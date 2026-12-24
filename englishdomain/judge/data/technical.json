@@ -1,0 +1,32 @@
+{
+"_doc": "Chemical/technical stems; names containing them read as lab terms, not brands.",
+"stems": [
+"methyl",
+"ethyl",
+"propyl",
+"butyl",
+"amino",
+"nitro",
+"chlor",
+"sulph",
+"sulf",
+"phosph",
+"hydrochl",
+"oxide",
+"carbonate",
+"acetyl",
+"benzene",
+"phenol",
+"deoxy",
+"isoprop",
+"dimeth",
+"trinit",
+"tetra",
+"polyeth",
+"ketone",
+"aldehyde",
+"fluor",
+"bromide",
+"iodide"
+]
+}

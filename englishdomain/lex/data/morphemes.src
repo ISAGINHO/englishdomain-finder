@@ -1,0 +1,1077 @@
+# format: text|meaning|themes|brand|link   (themes: ai sc mk bf cm ne) ; section header: @ kind origin
+@ combining greek
+techno|craft, technology, machine, robot|ai bf|.9|o
+neuro|nerve, brain, neural|ai mk sc|.85|o
+logo|word, reason, speech|mk cm|.7|o
+sopho|wise, wisdom|mk|.6|o
+psycho|mind, soul|mk|.4|o
+chrono|time|sc|.7|o
+cosmo|universe, order|sc ne|.75|o
+astro|star, space|sc ne|.8|o
+geo|earth|ne sc|.7|o
+bio|life, living|sc ne|.8|o
+eco|home, environment|ne|.75|o
+hydro|water|ne sc|.7|o
+aero|air|sc ne|.75|o
+photo|light|sc cm ne|.8|o
+electro|electric, spark|ai sc ne|.8|o
+thermo|heat|sc ne|.6|o
+cryo|cold, frost|sc ne|.5|o
+pyro|fire|ne|.4|o
+helio|sun|ne sc|.75|o
+seleno|moon|sc ne|.5|o
+tele|far, distance|ai cm|.8|o
+micro|small|sc ai|.7|o
+macro|large, broad|sc bf|.6|o
+mega|great, large|ai bf|.5|o
+nano|tiny, dwarf|sc ai|.7|o
+giga|giant, billion|ai|.5|o
+meta|beyond, change, among|ai mk|.8|a
+para|beside, alongside|mk|.4|a
+poly|many|sc|.6|o
+mono|one, single|sc|.6|o
+pan|all|mk|.6|o
+auto|self, automatic|ai|.85|o
+anthropo|human, mankind|mk sc|.35|o
+andro|man, human-like machine|ai|.4|o
+philo|loving, fond of|mk|.6|o
+phono|sound, voice|cm|.6|o
+kineto|motion|sc|.4|o
+dyna|power, force|sc ne|.75|o
+mechano|machine, mechanism|ai|.5|o
+morpho|form, shape|sc cm|.7|o
+onto|being, existence|mk|.5|o
+crypto|hidden, secret|ai bf|.7|o
+grapho|writing, drawing|cm mk|.4|o
+metro|measure|sc bf|.6|o
+geno|birth, kind, origin|sc|.6|o
+cardio|heart|sc|.4|o
+opto|sight, optic|ai sc|.7|o
+acousto|hearing, sound|sc|.3|o
+hyper|over, beyond, excess|ai|.6|e
+hypo|under, below|sc|.35|o
+iso|equal, same|sc|.7|o
+homo|same|sc|.3|o
+hetero|other, different|sc|.3|o
+ortho|straight, correct|sc|.5|o
+neo|new|ai cm|.85|o
+proto|first, original|ai sc|.75|o
+endo|within, inner|sc|.4|o
+exo|outer, outside|sc|.7|o
+tropho|nourishment|ne|.2|o
+pheno|show, appear|sc|.4|o
+noo|mind, intellect|mk|.5|o
+thymo|spirit, mind|mk|.2|o
+hedo|pleasure|mk|.2|o
+mnemo|memory|mk|.6|o
+oneiro|dream|mk cm|.3|o
+eido|image, form|cm mk|.3|o
+icono|image, icon|cm|.5|o
+stereo|solid, three-dimensional|cm sc|.5|o
+holo|whole, entire|ai sc|.7|o
+syn|together, with|mk ai|.7|o
+sym|together, with|mk|.5|o
+dia|through, across|mk|.5|a
+ana|up, back, again|mk|.4|a
+cata|down, thoroughly|mk|.3|a
+epi|upon, over|sc|.5|o
+peri|around, near|sc|.5|o
+tetra|four|sc|.5|o
+penta|five|sc|.5|o
+hexa|six|sc|.5|o
+octa|eight|sc|.5|o
+deca|ten|sc|.4|o
+hecto|hundred|sc|.3|o
+kilo|thousand|sc|.5|o
+tera|monster, trillion|ai|.5|o
+peta|quadrillion|ai|.4|o
+exa|outermost, quintillion|ai|.5|o
+zetta|sextillion|ai|.3|o
+yotta|septillion|ai|.3|o
+atmo|vapor, air|ne sc|.4|o
+litho|stone|ne|.4|o
+petro|rock, stone|ne bf|.3|o
+phyto|plant|ne sc|.4|o
+zoo|animal, living being|ne|.4|o
+ornitho|bird|ne|.2|o
+ichthyo|fish|ne|.1|o
+anemo|wind|ne|.4|o
+rheo|flow|sc ne|.5|o
+pneumo|breath, air|sc|.3|o
+chromo|color|cm sc|.7|o
+chromato|color|cm sc|.4|o
+cine|movement, film|cm|.7|o
+kino|movement, film|cm|.6|o
+melo|song, melody|cm|.7|o
+choreo|dance|cm|.4|o
+dramato|drama, action|cm|.2|o
+poeto|poem, maker|cm|.2|o
+theo|god|mk|.3|o
+mytho|story, tale|cm mk|.5|o
+cyto|cell|sc|.4|o
+gono|seed, offspring|sc|.2|o
+histo|tissue, web|sc|.2|o
+physio|nature, natural|sc|.4|o
+plasma|formed, molded|sc|.5|o
+stato|standing, steady|sc|.4|o
+kine|move|sc|.4|o
+tachy|fast, swift|sc ai|.6|o
+brachy|short|sc|.2|o
+@ root greek
+algo|pain, reckoning (algorithm)|ai|.8|o
+arithm|number|sc ai|.6|o
+nym|name|mk cm|.4|o
+onym|name|mk|.4|o
+gram|written, letter|cm mk|.6|o
+graph|write, draw|cm sc|.6|o
+phon|sound|cm|.5|o
+phot|light|sc|.6|o
+therm|heat|sc|.4|o
+kinet|motion|sc|.5|o
+dynam|power|sc|.5|o
+cosm|universe|sc|.6|o
+astr|star|sc|.6|o
+stella|star|sc ne|.6|o
+nous|mind, intellect|mk|.6|
+psyche|soul, mind|mk|.5|
+sophia|wisdom|mk|.6|
+logos|word, reason|mk|.7|
+ethos|character, custom|mk|.6|
+pathos|feeling, experience|mk cm|.3|
+eidos|form, idea|mk|.4|
+topos|place|mk|.4|
+kosmos|order, universe|sc|.5|
+cyber|steersman, control, digital|ai|.8|
+kybern|steer, govern|ai|.5|
+mechan|machine, device|ai|.5|
+synth|put together, combine|ai cm|.85|
+thesis|placing, proposition|mk|.4|
+theor|view, contemplate|mk sc|.4|
+heur|find, discover|mk ai|.4|
+eureka|I have found it|mk|.6|
+gnosis|knowledge|mk|.5|
+gnos|know|mk|.5|
+epistem|knowledge|mk|.4|
+doxa|opinion, belief|mk|.3|
+mathe|learning, study|sc mk|.4|
+mathem|learning, mathematics|sc|.4|
+geom|earth measure|sc|.4|
+metr|measure|sc|.5|
+meter|measure|sc|.4|
+scope|look, view|sc cm|.6|
+skop|look, view|sc|.4|
+opt|sight, eye|sc|.6|
+optic|sight|sc ai|.6|
+phan|show, appear|cm|.3|
+fan|show, appear|cm|.1|
+phas|appearance, stage|sc|.4|
+morph|form, shape|sc cm|.7|
+typ|impression, kind|cm sc|.4|
+type|impression, kind|cm sc|.5|
+tect|build, craft|ai bf|.5|
+arch|chief, first|bf|.5|
+archi|chief, master|bf|.5|
+chron|time|sc|.6|
+hyd|water|ne|.3|
+hydr|water|ne|.4|
+aqua|water|ne|.8|
+terra|earth, land|ne|.8|
+geo|earth|ne|.5|
+orb|circle, sphere|sc|.7|
+bio|life|sc|.5|
+zo|life, animal|ne|.2|
+phil|love, loving|mk|.5|
+crat|power, rule|bf|.2|
+cracy|rule|bf|.3|
+demo|people|bf|.4|o
+agora|marketplace, gathering|bf|.6|
+oiko|house, home|bf ne|.3|o
+nomos|law, custom|bf|.4|
+nomy|law, management|bf|.3|
+polis|city|bf|.5|
+poli|city|bf|.4|
+pharos|lighthouse|ne mk|.4|
+atlas|map book, titan|mk|.8|
+titan|giant|ai|.6|
+iris|rainbow, eye|cm sc|.7|
+helix|spiral|sc|.7|
+spira|coil, breath|sc|.4|
+sphere|globe, ball|sc|.6|
+cycle|circle, wheel|sc|.5|
+cyclo|circle|sc|.4|o
+kyklos|circle|sc|.4|
+axon|axis, nerve fiber|sc ai|.7|
+neuron|nerve cell|ai sc|.6|
+synapse|junction|ai sc|.6|
+dendro|tree|sc|.3|o
+nexus|connection, bond|ai|.85|
+lexi|word, speech|mk|.5|
+lexis|word|mk|.4|
+verbo|word|mk|.3|
+@ combining latin
+omni|all|ai bf|.75|i
+cogni|know, perceive|mk ai|.8|i
+sci|know|mk sc|.7|o
+scio|know|mk|.6|o
+lumi|light|ne cm|.8|i
+luci|light, clear|ne cm|.7|i
+sol|sun|ne|.7|a
+luna|moon|ne|.7|a
+stel|star|sc|.5|
+vita|life|ne|.7|
+vivi|alive, living|ne|.6|i
+vera|true|mk|.5|
+veri|true|mk|.6|i
+verus|true|mk|.4|
+clari|clear|mk|.6|i
+clar|clear, bright|mk|.6|
+nova|new|ai sc|.9|
+novo|new|bf|.6|
+novi|new|bf|.4|
+aqui|water|ne|.4|i
+terri|land|ne|.2|i
+flori|flower|ne|.4|i
+silvi|forest|ne|.4|i
+sylva|forest|ne|.6|
+verdi|green|ne|.4|i
+vento|wind|ne|.4|
+fluvi|river|ne|.3|i
+mari|sea|ne|.5|i
+maris|sea|ne|.3|
+ocean|great sea|ne|.6|
+aero|air|ne|.4|
+terra|earth|ne|.6|
+igni|fire|ne|.4|i
+ferro|iron|sc|.3|o
+aur|gold|bf|.5|
+auri|gold|bf|.5|i
+argent|silver|bf|.4|
+cupri|copper|sc|.2|
+plum|lead, feather|sc|.2|
+pond|weight|sc|.3|
+vect|carry, vector|ai sc|.6|
+vector|carrier, direction|ai sc|.7|
+quant|how much, amount|sc ai|.8|
+quanta|amounts, packets|sc|.7|
+qubit|quantum bit|ai sc|.7|
+mens|mind|mk|.5|
+ment|mind|mk|.3|
+mente|mind|mk|.5|
+anima|soul, breath|mk|.5|
+spiri|breath, spirit|mk|.4|i
+cerebra|brain|mk sc|.3|
+cereb|brain|mk|.3|
+sapi|wise, taste|mk|.6|i
+sapien|wise|mk|.6|
+sapient|wise, thinking|mk ai|.6|
+sentia|feeling, awareness|mk ai|.6|
+senti|feel|mk|.5|i
+sensi|feel, sense|ai mk|.5|i
+sens|feel, sense|ai mk|.5|
+intel|between, among|ai mk|.6|
+intelli|choose between, understand|ai mk|.6|i
+ratio|reason, reckoning|mk bf|.6|
+ratio|reason, reckoning|mk bf|.6|
+cogit|think|mk|.4|
+cogito|I think|mk|.5|
+memor|remember|mk|.4|
+memo|remember|mk bf|.5|o
+reg|rule, king|bf|.4|
+rex|king|bf|.5|
+lex|law, word|bf mk|.6|
+jus|law, right|bf|.3|
+fid|trust, faith|bf|.4|
+fidei|faith|bf|.2|
+fide|trust|bf|.4|
+cred|believe, trust|bf|.5|
+credo|I believe|bf mk|.6|
+fortis|strong|bf|.4|
+forti|strong|bf|.4|i
+vigor|strength|ne bf|.4|
+vigi|watchful|ai bf|.3|i
+vis|see, force|sc|.4|
+visi|see|ai cm|.6|i
+vision|sight, foresight|ai cm|.7|
+vista|view|cm ne|.7|
+specto|watch, look|sc cm|.3|
+spec|look, see|sc|.4|
+specula|watch tower, look|mk sc|.3|
+scrib|write|cm|.3|
+script|writing|cm ai|.6|
+verb|word|mk cm|.5|
+voca|voice, call|cm|.5|
+vox|voice|cm|.7|
+vocal|voice|cm|.5|
+audi|hear|cm|.6|i
+sono|sound|cm|.6|o
+son|sound|cm|.5|
+cant|sing|cm|.3|
+cano|sing|cm|.3|
+carmen|song|cm|.3|
+lyra|lyre|cm|.6|
+lyric|song-like|cm|.5|
+arte|art|cm|.5|
+ars|art, skill|cm|.4|
+artis|craftsman|cm|.3|
+fabri|make|cm ai|.4|i
+fab|make|cm|.4|
+fact|make, do|bf|.4|
+fac|make, do|bf|.4|
+fic|make|cm|.2|
+creat|make, produce|cm|.5|
+creo|create|cm|.5|
+gener|produce, beget|ai sc|.5|
+genesis|origin, creation|ai sc|.7|
+genus|kind, birth|sc|.4|
+genes|origin|sc|.4|
+gen|birth, kind|sc|.5|
+origo|origin|mk|.4|
+prim|first|bf|.5|
+prima|first|bf|.6|
+primo|first|bf|.5|
+primus|first|bf|.5|
+prime|first, best|bf|.7|
+pri|first|bf|.3|
+alt|high|bf|.5|
+alti|high|bf|.4|i
+alto|high|cm|.5|
+sum|highest, sum|bf sc|.4|
+summa|highest, whole|bf|.5|
+apex|top, peak|bf|.8|
+vertex|top, turning point|sc|.6|
+zenith|highest point|sc|.7|
+acme|peak|bf|.6|
+culmen|peak|bf|.3|
+cume|peak|bf|.2|
+cap|head|bf|.4|
+capi|head|bf|.4|i
+capita|heads|bf|.3|
+cardi|heart|sc|.3|
+corp|body|bf|.4|
+corpus|body|mk|.3|
+medi|middle|bf|.5|i
+mediu|middle|bf|.2|
+medio|middle|bf|.3|o
+centri|center|sc|.4|i
+centro|center|sc|.4|o
+cent|hundred|bf|.4|
+milli|thousand|sc|.4|i
+uni|one|bf sc|.7|
+unit|one, single|bf|.6|
+bi|two|sc|.4|
+duo|two|bf|.6|
+tri|three|sc|.5|
+quad|four|sc|.6|
+quin|five|sc|.4|
+septi|seven|sc|.3|i
+octo|eight|sc|.4|
+nona|nine|sc|.2|
+deci|tenth|sc|.4|i
+multi|many|bf ai|.7|
+pluri|many|bf|.3|i
+semi|half|sc|.4|
+demi|half|sc|.4|
+hemi|half|sc|.3|
+sesqui|one and a half|sc|.1|
+ambi|both|mk|.4|i
+ante|before|bf|.4|
+pre|before|bf|.5|
+post|after|bf|.5|
+retro|backward|cm|.7|
+ultra|beyond|ai|.7|
+super|above, over|bf|.6|
+supra|above|bf|.4|
+sur|over|bf|.4|
+trans|across, beyond|ai|.8|
+inter|between|ai|.7|
+intra|within|ai|.5|
+intro|inward|mk|.5|
+extra|outside, beyond|bf|.6|
+extro|outward|mk|.3|
+circum|around|sc|.3|
+contra|against|mk|.2|
+counter|against|bf|.2|
+infra|below, beneath|ai|.6|
+sub|under|ai|.5|
+subter|beneath|sc|.3|
+ob|against, toward|mk|.1|
+per|through|bf|.4|
+pro|forward, for|bf|.8|
+re|again, back|bf|.7|
+de|down, from|bf|.3|
+dis|apart|bf|.3|
+ex|out, from|bf|.5|
+in|in, into|bf|.3|
+com|with, together|bf|.5|
+con|with, together|bf|.6|
+co|with, together|bf|.7|
+col|with|bf|.3|
+cor|with|bf|.3|
+ad|toward|bf|.4|
+ab|away|sc|.2|
+a|not, without|sc|.2|
+ana|again|sc|.3|
+anti|against|sc|.1|
+apo|away from|sc|.3|
+arch|first, chief|bf|.4|
+mini|small|ai|.6|
+maxi|largest|bf|.5|
+maxim|greatest|bf|.6|
+opti|best|bf ai|.7|i
+optim|best|bf ai|.7|
+ultim|last, final|bf|.5|
+ultima|last, final|bf|.6|
+omega|last letter, end|ai|.7|
+alpha|first letter, beginning|ai bf|.85|
+beta|second letter, test|ai|.7|
+gamma|third letter|sc|.6|
+delta|fourth letter, change|sc bf|.8|
+sigma|sum, letter|sc bf|.8|
+theta|eighth letter|sc|.5|
+kappa|tenth letter|sc|.5|
+lambda|eleventh letter, function|ai sc|.8|
+zeta|sixth letter|sc|.5|
+epsilon|small quantity|sc|.5|
+omicron|small o|sc|.3|
+rho|density, letter|sc|.5|
+tau|time constant, letter|sc|.6|
+phi|golden ratio, letter|sc|.6|
+psi|wavefunction, letter|sc|.5|
+chi|energy, letter|sc|.5|
+eta|efficiency, letter|sc|.5|
+iota|tiny amount|sc|.6|
+mu|micro, letter|sc|.4|
+nu|frequency, letter|sc|.4|
+xi|letter, random variable|sc|.3|
+pi|circle constant|sc|.5|
+@ root latin
+ver|true, spring|mk ne|.4|
+gram|small weight|sc|.2|
+lumin|light|ne cm|.7|
+lucid|clear, shining|mk|.7|
+lumen|light unit|ne sc|.8|
+lux|light|ne sc|.8|
+nitid|shining|cm|.3|
+splend|shining|cm|.3|
+radi|ray, spoke|sc ne|.5|
+radius|ray, spoke|sc|.5|
+radian|ray measure|sc|.4|
+ray|beam|sc ne|.5|
+aura|breeze, glow|cm mk|.7|
+vita|life|ne|.7|
+viv|live|ne|.4|
+anim|living, soul|mk|.4|
+nat|born, nature|ne|.4|
+natur|nature|ne|.5|
+nasc|born|ne|.3|
+flor|flower|ne|.5|
+flora|flower, plants|ne|.7|
+fauna|animals|ne|.6|
+folio|leaf, page|cm|.5|
+foli|leaf|ne|.4|
+arbor|tree|ne|.6|
+dendr|tree|ne|.3|
+silva|forest|ne|.5|
+sylv|forest|ne|.5|
+nemo|grove, wood|ne|.5|
+mont|mountain|ne|.4|
+monte|mountain|ne|.5|
+alp|high mountain|ne|.5|
+alpine|mountain-like|ne|.5|
+petra|rock|ne|.5|
+saxo|rock|ne|.3|
+lapis|stone|ne|.5|
+gemma|gem, bud|ne bf|.6|
+gem|jewel|bf|.7|
+crystal|clear ice, mineral|sc ne|.6|
+cristal|clear ice|sc|.4|
+glaci|ice|ne|.3|i
+nivi|snow|ne|.3|i
+nix|snow|ne|.5|
+pluvi|rain|ne|.2|i
+tempest|storm|ne|.4|
+aer|air|ne|.4|
+aether|upper air, ether|sc ne|.6|
+ether|upper air, ether|sc ne|.6|
+aura|breath, glow|ne|.6|
+spirit|breath, spirit|mk|.5|
+flam|flame|ne|.3|
+flamma|flame|ne|.4|
+ember|glowing coal|ne|.5|
+cinder|ash|ne|.1|
+ardent|burning, passionate|ne|.3|
+ard|burn|ne|.2|
+calor|heat|sc|.3|
+calid|warm|ne|.2|
+frigo|cold|ne|.2|
+gel|freeze|ne|.3|
+aqua|water|ne|.8|
+liqu|flow, liquid|ne sc|.3|
+fluid|flowing|sc|.5|
+flu|flow|sc|.4|
+fluo|flow|sc|.3|
+flux|flow|ai sc|.8|
+fluent|flowing|mk|.4|
+rivus|stream|ne|.3|
+amnis|river|ne|.3|
+mar|sea|ne|.4|
+marina|sea|ne|.5|
+pelag|open sea|ne|.3|
+naut|sailor|ne|.4|
+nauti|sailor|ne|.4|i
+nav|ship|ne|.4|
+navi|ship, guide|ai ne|.6|i
+navig|steer|ai|.4|
+vela|sail|ne|.5|
+velo|speed, sail|sc|.6|o
+veloc|speed|sc|.5|
+celer|swift|sc|.3|
+rapid|quick|sc|.4|
+cita|swift|sc|.3|
+mobil|movable|ai|.4|
+mov|move|sc|.4|
+motio|movement|sc|.4|
+motor|mover|sc ai|.5|
+loco|place, move|sc|.3|
+locus|place|mk|.5|
+loc|place|mk|.4|
+topo|place|sc|.4|
+situ|place, site|mk|.3|
+@ root germanic
+nord|north|ne|.3|
+north|north|ne|.4|
+sud|south|ne|.2|
+ost|east|ne|.1|
+west|west|ne|.3|
+orient|east, to find one's bearings|ne|.4|
+zeph|west wind|ne|.3|
+aeolus|wind god|ne|.2|
+@ prefix latin
+ab|away from|sc|.1|
+@ prefix greek
+hyp|under|sc|.1|
+@ suffix greek
+ology|study of|mk sc|.6|
+onomy|system of laws|sc|.3|
+ism|practice, doctrine|mk|.3|
+ist|one who does|mk|.3|
+ic|relating to|mk|.5|
+ics|study of|sc|.5|
+ica|things of, matters of|mk|.6|
+oid|resembling|ai sc|.5|
+ode|way, path|ai|.4|
+onic|relating to|ai|.5|
+tron|instrument|ai sc|.7|
+tronic|electronic|ai|.5|
+tronix|electronics|ai|.5|
+gen|producer, born|sc|.5|
+genic|producing|sc|.4|
+graph|writer, drawer|cm|.5|
+graphy|writing|cm|.4|
+gram|message, writing|cm|.5|
+meter|measure|sc|.5|
+metry|measurement|sc|.3|
+nomy|law|bf|.2|
+phile|lover|mk|.3|
+phone|sound|cm|.4|
+phonic|sound-related|cm|.3|
+scope|viewer|sc|.6|
+sophy|wisdom|mk|.4|
+sphere|globe|sc|.4|
+thesis|setting|mk|.3|
+ize|to make|bf|.3|
+yze|to loosen|sc|.3|
+sis|process, state|sc|.3|
+sys|system|ai|.4|
+ast|doer|mk|.2|
+ax|axis, doer|ai|.6|
+ex|out|ai|.5|
+ix|doer, point|ai|.7|
+yx|doer|ai|.5|
+on|particle, unit|sc ai|.6|
+ion|moving particle|sc ai|.7|
+eon|age|sc|.6|
+aeon|age, eternity|sc mk|.6|
+ia|place, quality|mk|.5|
+ium|substance|sc|.3|
+us|male ending|mk|.3|
+a|feminine ending|mk|.3|
+@ suffix latin
+ify|to make|bf|.5|
+ity|state of|bf|.4|
+ive|having the nature|bf|.5|
+ate|to make, act|bf|.4|
+ation|process|bf|.4|
+ator|doer|ai bf|.6|
+or|doer|ai bf|.5|
+er|doer|bf|.5|
+ar|relating to|sc|.4|
+al|relating to|sc|.5|
+an|belonging to|mk|.4|
+ian|belonging to|mk|.4|
+ine|relating to|sc|.4|
+ile|capable of|sc|.4|
+ous|full of|mk|.2|
+ent|being, doing|mk|.3|
+ant|doer, being|bf|.4|
+ence|state, quality|mk|.2|
+ance|state, quality|mk|.2|
+ency|state, quality|mk|.2|
+ancy|state, quality|mk|.2|
+ure|result, process|mk|.3|
+ment|result, means|bf|.3|
+ia|state, place|mk|.5|
+ium|place, substance|mk|.4|
+ia|state|mk|.4|
+io|small, short|ai|.7|
+ico|small|ai|.4|
+ex|out|ai|.4|
+ora|things|ai|.4|
+ura|state|mk|.3|
+ula|small|sc|.4|
+ule|small|sc|.4|
+ulum|small|sc|.2|
+ette|small|cm|.2|
+et|small|cm|.3|
+let|small|ai|.4|
+ling|young, small|ne|.2|
+ly|in manner|mk|.1|
+ful|full of|mk|.2|
+less|without|mk|.1|
+ness|state of|mk|.1|
+ship|state, skill|bf|.2|
+hood|state of|mk|.1|
+wise|manner, wise|mk|.4|
+ward|direction|ne|.3|
+@ suffix english
+ify|to make|ai|.6|
+ly|manner|bf|.5|
+ery|place of|bf|.4|
+ry|place of|bf|.3|
+ix|doer|ai|.6|
+ex|out|ai|.5|
+@ word english
+spark|small fire, ignition|ai ne cm|.9|
+pulse|beat, rhythm|ai sc ne|.8|
+nova|new star|sc ai|.9|
+quasar|distant bright object|sc|.7|
+orbit|path around|sc|.8|
+vortex|whirl|sc ne|.7|
+prism|light splitter|sc cm|.85|
+lens|focus glass|sc cm ai|.8|
+focus|center point|mk bf|.8|
+beam|ray|sc ne|.6|
+glow|soft light|cm ne|.6|
+gleam|flash of light|cm|.6|
+shine|give light|cm|.5|
+bright|full of light|cm mk|.5|
+clear|bright, plain|mk|.7|
+sharp|keen|mk|.5|
+keen|sharp, eager|mk|.7|
+wise|having wisdom|mk|.6|
+sage|wise one|mk|.8|
+savant|learned person|mk|.6|
+scholar|learned person|mk|.5|
+mentor|wise guide|mk|.7|
+tutor|teacher|mk|.5|
+guide|leader, show the way|mk|.6|
+pilot|one who steers|ai|.7|
+helm|steering wheel|ai|.7|
+rudder|steering blade|ai|.3|
+compass|direction finder|mk ne|.8|
+anchor|hold fast|bf|.6|
+beacon|signal fire|ai|.8|
+signal|sign, cue|ai|.7|
+cipher|code|ai|.7|
+code|system of signs|ai|.8|
+logic|reasoning|ai mk|.7|
+reason|logic, cause|mk|.6|
+think|use the mind|mk|.5|
+thought|idea|mk|.5|
+idea|notion|mk|.7|
+notion|idea, concept|mk|.5|
+concept|abstract idea|mk|.5|
+insight|deep understanding|mk|.8|
+intuit|sense directly|mk|.6|
+wit|quick mind|mk|.5|
+mind|thinking self|mk|.7|
+brain|thinking organ|mk ai|.7|
+neural|of nerves|ai|.6|
+model|representation|ai sc|.6|
+agent|actor, doer|ai|.7|
+bot|robot|ai|.6|
+robot|automaton|ai|.5|
+droid|android|ai|.5|
+cyborg|part machine|ai|.4|
+mecha|machine|ai|.6|
+machine|device|ai|.4|
+engine|motor|ai|.7|
+motor|drive|ai|.5|
+gear|cog|ai|.5|
+cog|tooth wheel|ai|.7|
+chip|small piece, circuit|ai|.5|
+silicon|chip material|ai|.5|
+circuit|loop path|ai|.5|
+wire|thin cable|ai|.4|
+node|point of connection|ai|.8|
+net|network, mesh|ai|.7|
+web|network|ai|.5|
+mesh|net|ai|.7|
+grid|lattice|ai|.7|
+link|connect|ai|.8|
+sync|in time|ai|.8|
+stack|pile|ai|.7|
+cloud|mass in sky, online|ai|.6|
+data|facts|ai|.7|
+byte|eight bits|ai|.7|
+bit|small piece|ai|.6|
+pixel|picture element|ai cm|.7|
+vector|direction|ai sc|.7|
+matrix|grid of numbers|ai sc|.7|
+tensor|stretching entity|ai sc|.7|
+graph|network of nodes|ai sc|.6|
+tree|branching structure|ai ne|.5|
+leaf|tree part|ne|.5|
+root|origin, base|ai ne|.6|
+seed|origin of growth|ne bf|.7|
+sprout|new growth|ne|.5|
+bloom|flower, flourish|ne|.7|
+grove|small wood|ne|.7|
+glade|clearing|ne|.6|
+meadow|grassland|ne|.5|
+river|stream|ne|.4|
+brook|small stream|ne|.6|
+creek|small stream|ne|.4|
+delta|river mouth|ne|.6|
+tide|sea rise|ne|.7|
+wave|surge|ne sc|.7|
+surge|rush|ne|.6|
+current|flow|ne sc|.5|
+ripple|small wave|ne|.7|
+drift|slow movement|ne|.4|
+breeze|gentle wind|ne|.5|
+gust|puff of wind|ne|.4|
+zephyr|west wind|ne|.7|
+storm|tempest|ne|.3|
+thunder|loud sound|ne|.3|
+lightning|flash|ne|.4|
+volt|unit of potential|ne sc|.8|
+watt|unit of power|ne sc|.7|
+amp|unit of current|ne sc|.6|
+ohm|unit of resistance|sc|.6|
+joule|unit of energy|sc|.6|
+tesla|unit of field|sc|.5|
+solar|of the sun|ne|.6|
+lunar|of the moon|ne|.6|
+stellar|of the stars|sc|.7|
+astral|of the stars|sc|.6|
+cosmic|of the cosmos|sc|.6|
+galaxy|star system|sc|.6|
+nebula|cloud of stars|sc|.7|
+comet|icy visitor|sc|.7|
+meteor|shooting star|sc|.6|
+planet|wandering body|sc|.5|
+atom|indivisible unit|sc|.7|
+ion|charged particle|sc|.8|
+photon|light particle|sc|.7|
+quark|particle|sc|.7|
+quantum|discrete amount|sc ai|.7|
+proton|positive particle|sc|.5|
+neutron|neutral particle|sc|.5|
+fusion|joining|sc ne|.7|
+fission|splitting|sc|.2|
+entropy|disorder|sc|.5|
+axiom|accepted truth|mk sc|.8|
+theorem|proven statement|sc|.6|
+lemma|helping proof|sc|.8|
+proof|evidence|sc mk|.6|
+sum|total|sc bf|.6|
+zero|nothing|sc|.5|
+unity|oneness|sc|.6|
+infinity|endless|sc|.4|
+limit|boundary|sc|.5|
+curve|bend|sc|.6|
+angle|corner|sc|.5|
+arc|curve|sc|.7|
+vertex|corner|sc|.6|
+plane|flat surface|sc|.6|
+point|dot|sc|.5|
+line|stroke|sc|.5|
+ratio|proportion|sc|.5|
+index|pointer, list|ai bf|.7|
+metric|measure|bf sc|.6|
+scale|ladder, measure|bf|.6|
+trend|direction|bf|.6|
+yield|return|bf|.5|
+asset|valuable thing|bf|.5|
+equity|fairness, ownership|bf|.5|
+fund|stock of money|bf|.6|
+capital|wealth, head|bf|.6|
+merit|worth|bf|.7|
+value|worth|bf|.7|
+worth|value|bf|.6|
+trade|exchange|bf|.6|
+market|place of trade|bf|.5|
+forum|public square|bf|.7|
+agora|marketplace|bf|.7|
+vendor|seller|bf|.3|
+broker|dealer|bf|.4|
+bridge|crossing|bf|.6|
+anchor|hold|bf|.5|
+crest|top|bf|.7|
+summit|top|bf|.7|
+peak|top|bf|.7|
+apex|top|bf|.8|
+ridge|crest|ne|.5|
+vista|view|cm|.7|
+canvas|painting cloth|cm|.8|
+palette|colors|cm|.8|
+hue|color|cm|.7|
+tint|light color|cm|.6|
+tone|sound, color|cm|.7|
+shade|dim|cm|.4|
+frame|border|cm|.6|
+sketch|rough drawing|cm|.7|
+draft|rough form|cm|.6|
+motif|theme|cm|.7|
+verse|poetry|cm|.7|
+rhyme|echo of sound|cm|.6|
+rhythm|beat|cm|.6|
+tempo|speed of music|cm|.7|
+chord|notes together|cm|.7|
+melody|tune|cm|.5|
+lyric|song words|cm|.6|
+echo|repeat sound|cm|.7|
+muse|inspirer|cm mk|.9|
+story|tale|cm|.5|
+saga|long tale|cm|.7|
+fable|tale|cm|.7|
+myth|ancient tale|cm|.6|
+legend|famous tale|cm|.4|
+quest|search|cm mk|.7|
+journey|trip|cm|.4|
+voyage|sea trip|cm|.4|
+scene|view|cm|.6|
+stage|platform|cm|.6|
+studio|workplace|cm|.6|
+atelier|workshop|cm|.5|
+loom|weaving frame|cm|.7|
+weave|interlace|cm|.6|
+thread|strand|cm ai|.6|
+fiber|thread|cm sc|.4|
+fabric|cloth|cm|.4|
+craft|skill|cm|.6|
+forge|workshop|cm bf|.7|
+anvil|smith's block|cm|.4|
+@ word latin
+vox|voice|cm|.7|
+lumen|light|ne|.8|
+terra|earth|ne|.6|
+aqua|water|ne|.8|
+ignis|fire|ne|.5|
+ventus|wind|ne|.5|
+caelum|sky|ne|.4|
+stella|star|ne|.6|
+astra|stars|ne|.6|
+sidus|star|ne|.3|
+mundus|world|mk|.5|
+nexus|bond|ai|.85|
+opus|work|cm|.7|
+ergo|therefore|mk|.7|
+sophos|wise|mk|.4|
+verum|truth|mk|.4|
+veritas|truth|mk|.5|
+lucis|of light|ne|.4|
+fortuna|luck|bf|.4|
+gloria|glory|bf|.3|
+virtus|virtue|bf mk|.4|
+mens|mind|mk|.4|
+cor|heart|mk|.4|
+animus|spirit|mk|.2|
+genius|inborn talent|mk|.7|
+ingenium|talent|mk|.4|
+ratio|reason|mk|.5|
+fides|trust|bf|.3|
+pax|peace|mk|.6|
+lex|law|bf|.5|
+rex|king|bf|.5|
+regis|king's|bf|.2|
+dux|leader|bf|.5|
+magna|great|bf|.5|
+magnus|great|bf|.4|
+maxima|greatest|bf|.4|
+minima|least|sc|.3|
+optima|best|bf|.5|
+nova|new|ai|.9|
+novus|new|ai|.5|
+vita|life|ne|.6|
+anima|soul|mk|.5|
+lux|light|ne|.8|
+umbra|shade|cm|.5|
+nox|night|ne|.5|
+dies|day|ne|.3|
+aurora|dawn|ne|.8|
+solis|of the sun|ne|.3|
+lunae|of the moon|ne|.2|
+orbis|circle, world|sc|.5|
+axis|line of rotation|sc|.6|
+nodus|knot|ai|.3|
+rete|net|ai|.3|
+textus|woven|ai cm|.3|
+codex|book, code|ai cm|.7|
+liber|book|mk|.4|
+scriptum|writing|cm|.3|
+doctus|taught|mk|.2|
+sapiens|wise|mk|.5|
+cognito|known|mk|.6|
+intellectus|understanding|mk|.2|
+mentis|of the mind|mk|.3|
+@ word greek
+atom|uncuttable|sc|.7|
+cosmos|order, universe|sc|.7|
+chaos|void|sc|.4|
+logos|word, reason|mk|.7|
+nous|mind|mk|.6|
+psyche|soul|mk|.5|
+sophia|wisdom|mk|.6|
+techne|craft|ai|.7|
+tekne|craft|ai|.5|
+arete|excellence|mk bf|.7|
+kairos|right moment|mk bf|.6|
+chronos|time|sc|.6|
+aion|age|sc|.4|
+eidos|form|mk|.4|
+ethos|character|mk|.6|
+mythos|story|cm|.6|
+agora|marketplace|bf|.7|
+stoa|porch|mk|.6|
+polis|city|bf|.5|
+oikos|house|bf|.3|
+nomos|law|bf|.4|
+telos|goal, end|mk|.7|
+topos|place|mk|.4|
+pneuma|breath|mk|.4|
+hyle|matter|sc|.3|
+physis|nature|sc|.3|
+aether|upper sky|sc|.6|
+helios|sun|ne|.6|
+selene|moon|ne|.6|
+gaia|earth|ne|.6|
+eos|dawn|ne|.6|
+hemera|day|ne|.3|
+nyx|night|ne|.5|
+zeus|sky god|mk|.2|
+athena|wisdom goddess|mk|.4|
+apollo|sun god|cm|.5|
+hermes|messenger god|ai bf|.5|
+iris|messenger, rainbow|cm|.7|
+nike|victory|bf|.1|
+orion|hunter, star group|sc|.7|
+lyra|harp, star group|cm sc|.7|
+vega|star name|sc|.7|
+sirius|bright star|sc|.5|
+altair|star name|sc|.6|
+rigel|star name|sc|.5|
+polaris|north star|sc|.6|
+@ word germanic
+fire|flame|ne|.4|
+flame|burning gas|ne|.5|
+frost|ice crust|ne|.6|
+snow|ice flakes|ne|.5|
+rain|water drops|ne|.4|
+mist|fine fog|ne|.6|
+dawn|first light|ne|.7|
+dusk|twilight|ne|.5|
+ember|glowing coal|ne|.5|
+stone|rock|ne|.4|
+rock|stone|ne|.4|
+cliff|steep rock|ne|.4|
+dune|sand hill|ne|.7|
+reef|ridge in sea|ne|.6|
+cove|small bay|ne|.7|
+bay|inlet|ne|.5|
+harbor|safe port|ne bf|.6|
+haven|safe place|ne|.7|
+shore|coast|ne|.5|
+isle|island|ne|.6|
+oak|tree|ne|.7|
+ash|tree|ne|.3|
+elm|tree|ne|.6|
+pine|tree|ne|.5|
+fern|plant|ne|.7|
+moss|plant|ne|.5|
+ivy|climbing plant|ne|.6|
+lotus|water flower|ne|.5|
+willow|tree|ne|.6|
+cedar|tree|ne|.6|
+aspen|tree|ne|.6|
+birch|tree|ne|.4|
+hawk|bird of prey|ne|.5|
+falcon|swift bird|ne|.6|
+raven|dark bird|ne|.5|
+wren|small bird|ne|.6|
+lark|morning bird|ne cm|.7|
+swift|quick|ne|.7|
+fox|clever animal|ne|.6|
+wolf|pack animal|ne|.2|
+lynx|wild cat|ne|.7|
+otter|river animal|ne|.5|
+orca|sea animal|ne|.6|
+koi|carp|ne|.7|
+quartz|mineral|sc|.6|
+opal|gem|cm|.6|
+amber|resin|cm|.6|
+jade|green stone|cm|.6|
+onyx|black stone|cm|.6|
+ruby|red gem|bf|.5|
+pearl|sea gem|bf|.6|
+coral|reef animal|ne|.5|
+cobalt|blue metal|sc|.6|
+neon|noble gas|sc cm|.7|
+argon|noble gas|sc|.5|
+xenon|noble gas|sc|.6|
+helium|light gas|sc|.5|
+carbon|element|sc ne|.6|
+zinc|metal|sc|.3|
+iron|metal|bf|.3|
+steel|alloy|bf|.4|
+bronze|alloy|bf|.3|
+silver|metal|bf|.4|
+gold|metal|bf|.5|
+platinum|metal|bf|.3|
+titan|giant|ai|.6|
+atlas|map book|mk|.8|
+mosaic|picture of tiles|cm|.7|
+tile|flat piece|cm|.5|
+kite|flying toy|cm|.4|
+sail|wind sheet|ne|.5|
+mast|ship pole|ne|.3|
+keel|ship spine|ne|.4|
+anchor|ship hook|ne|.4|
+harvest|gathering|ne|.4|
+orchard|fruit trees|ne|.5|
+garden|planted yard|ne|.4|
+terrace|steps of land|ne|.4|
+trail|path|ne|.5|
+path|way|mk|.6|
+way|road, method|mk|.6|
+bridge|span|bf|.6|
+gate|entrance|ai|.6|
+door|entrance|ai|.4|
+key|opener|ai|.6|
+lock|fastener|ai|.3|
+open|not closed|ai|.6|
+core|center|ai|.8|
+base|foundation|ai|.6|
+hub|center|ai|.8|
+loop|circle|ai|.7|
+fuse|join|ai|.7|
+blend|mix|cm|.5|
+mix|combine|cm|.4|
+merge|join|ai|.5|
+join|connect|ai|.5|
+bond|tie|ai|.5|
+tie|knot|ai|.4|
+knot|tied loop|ai|.5|
+weft|crosswise thread|cm|.4|
+warp|lengthwise thread, bend|ai|.6|

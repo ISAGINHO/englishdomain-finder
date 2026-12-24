@@ -1,0 +1,10723 @@
+[
+{
+"text": "techno",
+"kind": "combining",
+"meaning": "craft, technology, machine, robot",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.9,
+"link": "o"
+},
+{
+"text": "neuro",
+"kind": "combining",
+"meaning": "nerve, brain, neural",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.85,
+"link": "o"
+},
+{
+"text": "logo",
+"kind": "combining",
+"meaning": "word, reason, speech",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"creative_media"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "sopho",
+"kind": "combining",
+"meaning": "wise, wisdom",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "chrono",
+"kind": "combining",
+"meaning": "time",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "cosmo",
+"kind": "combining",
+"meaning": "universe, order",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "astro",
+"kind": "combining",
+"meaning": "star, space",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "geo",
+"kind": "combining",
+"meaning": "earth",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "bio",
+"kind": "combining",
+"meaning": "life, living",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "eco",
+"kind": "combining",
+"meaning": "home, environment",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "hydro",
+"kind": "combining",
+"meaning": "water",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "aero",
+"kind": "combining",
+"meaning": "air",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "photo",
+"kind": "combining",
+"meaning": "light",
+"origin": "greek",
+"themes": [
+"science_math",
+"creative_media",
+"nature_energy"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "electro",
+"kind": "combining",
+"meaning": "electric, spark",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math",
+"nature_energy"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "thermo",
+"kind": "combining",
+"meaning": "heat",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "cryo",
+"kind": "combining",
+"meaning": "cold, frost",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "pyro",
+"kind": "combining",
+"meaning": "fire",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "helio",
+"kind": "combining",
+"meaning": "sun",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "seleno",
+"kind": "combining",
+"meaning": "moon",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "tele",
+"kind": "combining",
+"meaning": "far, distance",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "micro",
+"kind": "combining",
+"meaning": "small",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "macro",
+"kind": "combining",
+"meaning": "large, broad",
+"origin": "greek",
+"themes": [
+"science_math",
+"business_finance"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "mega",
+"kind": "combining",
+"meaning": "great, large",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "nano",
+"kind": "combining",
+"meaning": "tiny, dwarf",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "giga",
+"kind": "combining",
+"meaning": "giant, billion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "meta",
+"kind": "combining",
+"meaning": "beyond, change, among",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.8,
+"link": "a"
+},
+{
+"text": "para",
+"kind": "combining",
+"meaning": "beside, alongside",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "a"
+},
+{
+"text": "poly",
+"kind": "combining",
+"meaning": "many",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "mono",
+"kind": "combining",
+"meaning": "one, single",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "pan",
+"kind": "combining",
+"meaning": "all",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "auto",
+"kind": "combining",
+"meaning": "self, automatic",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.85,
+"link": "o"
+},
+{
+"text": "anthropo",
+"kind": "combining",
+"meaning": "human, mankind",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.35,
+"link": "o"
+},
+{
+"text": "andro",
+"kind": "combining",
+"meaning": "man, human-like machine",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "philo",
+"kind": "combining",
+"meaning": "loving, fond of",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "phono",
+"kind": "combining",
+"meaning": "sound, voice",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "kineto",
+"kind": "combining",
+"meaning": "motion",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "dyna",
+"kind": "combining",
+"meaning": "power, force",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "mechano",
+"kind": "combining",
+"meaning": "machine, mechanism",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "morpho",
+"kind": "combining",
+"meaning": "form, shape",
+"origin": "greek",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "onto",
+"kind": "combining",
+"meaning": "being, existence",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "crypto",
+"kind": "combining",
+"meaning": "hidden, secret",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "grapho",
+"kind": "combining",
+"meaning": "writing, drawing",
+"origin": "greek",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "metro",
+"kind": "combining",
+"meaning": "measure",
+"origin": "greek",
+"themes": [
+"science_math",
+"business_finance"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "geno",
+"kind": "combining",
+"meaning": "birth, kind, origin",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "cardio",
+"kind": "combining",
+"meaning": "heart",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "opto",
+"kind": "combining",
+"meaning": "sight, optic",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "acousto",
+"kind": "combining",
+"meaning": "hearing, sound",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "hyper",
+"kind": "combining",
+"meaning": "over, beyond, excess",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6,
+"link": "e"
+},
+{
+"text": "hypo",
+"kind": "combining",
+"meaning": "under, below",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.35,
+"link": "o"
+},
+{
+"text": "iso",
+"kind": "combining",
+"meaning": "equal, same",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "homo",
+"kind": "combining",
+"meaning": "same",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "hetero",
+"kind": "combining",
+"meaning": "other, different",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "ortho",
+"kind": "combining",
+"meaning": "straight, correct",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "neo",
+"kind": "combining",
+"meaning": "new",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.85,
+"link": "o"
+},
+{
+"text": "proto",
+"kind": "combining",
+"meaning": "first, original",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.75,
+"link": "o"
+},
+{
+"text": "endo",
+"kind": "combining",
+"meaning": "within, inner",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "exo",
+"kind": "combining",
+"meaning": "outer, outside",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "tropho",
+"kind": "combining",
+"meaning": "nourishment",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "pheno",
+"kind": "combining",
+"meaning": "show, appear",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "noo",
+"kind": "combining",
+"meaning": "mind, intellect",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "thymo",
+"kind": "combining",
+"meaning": "spirit, mind",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "hedo",
+"kind": "combining",
+"meaning": "pleasure",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "mnemo",
+"kind": "combining",
+"meaning": "memory",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "oneiro",
+"kind": "combining",
+"meaning": "dream",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"creative_media"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "eido",
+"kind": "combining",
+"meaning": "image, form",
+"origin": "greek",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "icono",
+"kind": "combining",
+"meaning": "image, icon",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "stereo",
+"kind": "combining",
+"meaning": "solid, three-dimensional",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "holo",
+"kind": "combining",
+"meaning": "whole, entire",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "syn",
+"kind": "combining",
+"meaning": "together, with",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "sym",
+"kind": "combining",
+"meaning": "together, with",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "dia",
+"kind": "combining",
+"meaning": "through, across",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "a"
+},
+{
+"text": "ana",
+"kind": "combining",
+"meaning": "up, back, again",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "a"
+},
+{
+"text": "cata",
+"kind": "combining",
+"meaning": "down, thoroughly",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3,
+"link": "a"
+},
+{
+"text": "epi",
+"kind": "combining",
+"meaning": "upon, over",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "peri",
+"kind": "combining",
+"meaning": "around, near",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "tetra",
+"kind": "combining",
+"meaning": "four",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "penta",
+"kind": "combining",
+"meaning": "five",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "hexa",
+"kind": "combining",
+"meaning": "six",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "octa",
+"kind": "combining",
+"meaning": "eight",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "deca",
+"kind": "combining",
+"meaning": "ten",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "hecto",
+"kind": "combining",
+"meaning": "hundred",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "kilo",
+"kind": "combining",
+"meaning": "thousand",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "tera",
+"kind": "combining",
+"meaning": "monster, trillion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "peta",
+"kind": "combining",
+"meaning": "quadrillion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "exa",
+"kind": "combining",
+"meaning": "outermost, quintillion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "zetta",
+"kind": "combining",
+"meaning": "sextillion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "yotta",
+"kind": "combining",
+"meaning": "septillion",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "atmo",
+"kind": "combining",
+"meaning": "vapor, air",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "litho",
+"kind": "combining",
+"meaning": "stone",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "petro",
+"kind": "combining",
+"meaning": "rock, stone",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"business_finance"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "phyto",
+"kind": "combining",
+"meaning": "plant",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "zoo",
+"kind": "combining",
+"meaning": "animal, living being",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "ornitho",
+"kind": "combining",
+"meaning": "bird",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "ichthyo",
+"kind": "combining",
+"meaning": "fish",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.1,
+"link": "o"
+},
+{
+"text": "anemo",
+"kind": "combining",
+"meaning": "wind",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "rheo",
+"kind": "combining",
+"meaning": "flow",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "pneumo",
+"kind": "combining",
+"meaning": "breath, air",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "chromo",
+"kind": "combining",
+"meaning": "color",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "chromato",
+"kind": "combining",
+"meaning": "color",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "cine",
+"kind": "combining",
+"meaning": "movement, film",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "kino",
+"kind": "combining",
+"meaning": "movement, film",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "melo",
+"kind": "combining",
+"meaning": "song, melody",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "choreo",
+"kind": "combining",
+"meaning": "dance",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "dramato",
+"kind": "combining",
+"meaning": "drama, action",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "poeto",
+"kind": "combining",
+"meaning": "poem, maker",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "theo",
+"kind": "combining",
+"meaning": "god",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "mytho",
+"kind": "combining",
+"meaning": "story, tale",
+"origin": "greek",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "cyto",
+"kind": "combining",
+"meaning": "cell",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "gono",
+"kind": "combining",
+"meaning": "seed, offspring",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "histo",
+"kind": "combining",
+"meaning": "tissue, web",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "physio",
+"kind": "combining",
+"meaning": "nature, natural",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "plasma",
+"kind": "combining",
+"meaning": "formed, molded",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "stato",
+"kind": "combining",
+"meaning": "standing, steady",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "kine",
+"kind": "combining",
+"meaning": "move",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "tachy",
+"kind": "combining",
+"meaning": "fast, swift",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "brachy",
+"kind": "combining",
+"meaning": "short",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.2,
+"link": "o"
+},
+{
+"text": "algo",
+"kind": "root",
+"meaning": "pain, reckoning (algorithm)",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8,
+"link": "o"
+},
+{
+"text": "arithm",
+"kind": "root",
+"meaning": "number",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "nym",
+"kind": "root",
+"meaning": "name",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"creative_media"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "onym",
+"kind": "root",
+"meaning": "name",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "gram",
+"kind": "root",
+"meaning": "written, letter",
+"origin": "greek",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "graph",
+"kind": "root",
+"meaning": "write, draw",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "phon",
+"kind": "root",
+"meaning": "sound",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "phot",
+"kind": "root",
+"meaning": "light",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "therm",
+"kind": "root",
+"meaning": "heat",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "kinet",
+"kind": "root",
+"meaning": "motion",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "dynam",
+"kind": "root",
+"meaning": "power",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "cosm",
+"kind": "root",
+"meaning": "universe",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "astr",
+"kind": "root",
+"meaning": "star",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "stella",
+"kind": "root",
+"meaning": "star",
+"origin": "greek",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "nous",
+"kind": "root",
+"meaning": "mind, intellect",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "psyche",
+"kind": "root",
+"meaning": "soul, mind",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "sophia",
+"kind": "root",
+"meaning": "wisdom",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "logos",
+"kind": "root",
+"meaning": "word, reason",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "ethos",
+"kind": "root",
+"meaning": "character, custom",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "pathos",
+"kind": "root",
+"meaning": "feeling, experience",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "eidos",
+"kind": "root",
+"meaning": "form, idea",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "topos",
+"kind": "root",
+"meaning": "place",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "kosmos",
+"kind": "root",
+"meaning": "order, universe",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "cyber",
+"kind": "root",
+"meaning": "steersman, control, digital",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "kybern",
+"kind": "root",
+"meaning": "steer, govern",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "mechan",
+"kind": "root",
+"meaning": "machine, device",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "synth",
+"kind": "root",
+"meaning": "put together, combine",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.85
+},
+{
+"text": "thesis",
+"kind": "root",
+"meaning": "placing, proposition",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "theor",
+"kind": "root",
+"meaning": "view, contemplate",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "heur",
+"kind": "root",
+"meaning": "find, discover",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "eureka",
+"kind": "root",
+"meaning": "I have found it",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "gnosis",
+"kind": "root",
+"meaning": "knowledge",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "gnos",
+"kind": "root",
+"meaning": "know",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "epistem",
+"kind": "root",
+"meaning": "knowledge",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "doxa",
+"kind": "root",
+"meaning": "opinion, belief",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "mathe",
+"kind": "root",
+"meaning": "learning, study",
+"origin": "greek",
+"themes": [
+"science_math",
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "mathem",
+"kind": "root",
+"meaning": "learning, mathematics",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "geom",
+"kind": "root",
+"meaning": "earth measure",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "metr",
+"kind": "root",
+"meaning": "measure",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "meter",
+"kind": "root",
+"meaning": "measure",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "scope",
+"kind": "root",
+"meaning": "look, view",
+"origin": "greek",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "skop",
+"kind": "root",
+"meaning": "look, view",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "opt",
+"kind": "root",
+"meaning": "sight, eye",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "optic",
+"kind": "root",
+"meaning": "sight",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "phan",
+"kind": "root",
+"meaning": "show, appear",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "fan",
+"kind": "root",
+"meaning": "show, appear",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.1
+},
+{
+"text": "phas",
+"kind": "root",
+"meaning": "appearance, stage",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "morph",
+"kind": "root",
+"meaning": "form, shape",
+"origin": "greek",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "typ",
+"kind": "root",
+"meaning": "impression, kind",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "type",
+"kind": "root",
+"meaning": "impression, kind",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "tect",
+"kind": "root",
+"meaning": "build, craft",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "arch",
+"kind": "root",
+"meaning": "chief, first",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "archi",
+"kind": "root",
+"meaning": "chief, master",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "chron",
+"kind": "root",
+"meaning": "time",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "hyd",
+"kind": "root",
+"meaning": "water",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "hydr",
+"kind": "root",
+"meaning": "water",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "aqua",
+"kind": "root",
+"meaning": "water",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "terra",
+"kind": "root",
+"meaning": "earth, land",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "geo",
+"kind": "root",
+"meaning": "earth",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "orb",
+"kind": "root",
+"meaning": "circle, sphere",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "bio",
+"kind": "root",
+"meaning": "life",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "zo",
+"kind": "root",
+"meaning": "life, animal",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "phil",
+"kind": "root",
+"meaning": "love, loving",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "crat",
+"kind": "root",
+"meaning": "power, rule",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "cracy",
+"kind": "root",
+"meaning": "rule",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "demo",
+"kind": "root",
+"meaning": "people",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "agora",
+"kind": "root",
+"meaning": "marketplace, gathering",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "oiko",
+"kind": "root",
+"meaning": "house, home",
+"origin": "greek",
+"themes": [
+"business_finance",
+"nature_energy"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "nomos",
+"kind": "root",
+"meaning": "law, custom",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "nomy",
+"kind": "root",
+"meaning": "law, management",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "polis",
+"kind": "root",
+"meaning": "city",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "poli",
+"kind": "root",
+"meaning": "city",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "pharos",
+"kind": "root",
+"meaning": "lighthouse",
+"origin": "greek",
+"themes": [
+"nature_energy",
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "atlas",
+"kind": "root",
+"meaning": "map book, titan",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.8
+},
+{
+"text": "titan",
+"kind": "root",
+"meaning": "giant",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "iris",
+"kind": "root",
+"meaning": "rainbow, eye",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "helix",
+"kind": "root",
+"meaning": "spiral",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "spira",
+"kind": "root",
+"meaning": "coil, breath",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "sphere",
+"kind": "root",
+"meaning": "globe, ball",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "cycle",
+"kind": "root",
+"meaning": "circle, wheel",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "cyclo",
+"kind": "root",
+"meaning": "circle",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "kyklos",
+"kind": "root",
+"meaning": "circle",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "axon",
+"kind": "root",
+"meaning": "axis, nerve fiber",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "neuron",
+"kind": "root",
+"meaning": "nerve cell",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "synapse",
+"kind": "root",
+"meaning": "junction",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "dendro",
+"kind": "root",
+"meaning": "tree",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "nexus",
+"kind": "root",
+"meaning": "connection, bond",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.85
+},
+{
+"text": "lexi",
+"kind": "root",
+"meaning": "word, speech",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "lexis",
+"kind": "root",
+"meaning": "word",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "verbo",
+"kind": "root",
+"meaning": "word",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "omni",
+"kind": "combining",
+"meaning": "all",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.75,
+"link": "i"
+},
+{
+"text": "cogni",
+"kind": "combining",
+"meaning": "know, perceive",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.8,
+"link": "i"
+},
+{
+"text": "sci",
+"kind": "combining",
+"meaning": "know",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.7,
+"link": "o"
+},
+{
+"text": "scio",
+"kind": "combining",
+"meaning": "know",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "lumi",
+"kind": "combining",
+"meaning": "light",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"creative_media"
+],
+"brand": 0.8,
+"link": "i"
+},
+{
+"text": "luci",
+"kind": "combining",
+"meaning": "light, clear",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"creative_media"
+],
+"brand": 0.7,
+"link": "i"
+},
+{
+"text": "sol",
+"kind": "combining",
+"meaning": "sun",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7,
+"link": "a"
+},
+{
+"text": "luna",
+"kind": "combining",
+"meaning": "moon",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7,
+"link": "a"
+},
+{
+"text": "stel",
+"kind": "combining",
+"meaning": "star",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "vita",
+"kind": "combining",
+"meaning": "life",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "vivi",
+"kind": "combining",
+"meaning": "alive, living",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "vera",
+"kind": "combining",
+"meaning": "true",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "veri",
+"kind": "combining",
+"meaning": "true",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "verus",
+"kind": "combining",
+"meaning": "true",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "clari",
+"kind": "combining",
+"meaning": "clear",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "clar",
+"kind": "combining",
+"meaning": "clear, bright",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "nova",
+"kind": "combining",
+"meaning": "new",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.9
+},
+{
+"text": "novo",
+"kind": "combining",
+"meaning": "new",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "novi",
+"kind": "combining",
+"meaning": "new",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "aqui",
+"kind": "combining",
+"meaning": "water",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "terri",
+"kind": "combining",
+"meaning": "land",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2,
+"link": "i"
+},
+{
+"text": "flori",
+"kind": "combining",
+"meaning": "flower",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "silvi",
+"kind": "combining",
+"meaning": "forest",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "sylva",
+"kind": "combining",
+"meaning": "forest",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "verdi",
+"kind": "combining",
+"meaning": "green",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "vento",
+"kind": "combining",
+"meaning": "wind",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "fluvi",
+"kind": "combining",
+"meaning": "river",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "mari",
+"kind": "combining",
+"meaning": "sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5,
+"link": "i"
+},
+{
+"text": "maris",
+"kind": "combining",
+"meaning": "sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "ocean",
+"kind": "combining",
+"meaning": "great sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "terra",
+"kind": "combining",
+"meaning": "earth",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "igni",
+"kind": "combining",
+"meaning": "fire",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "ferro",
+"kind": "combining",
+"meaning": "iron",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "aur",
+"kind": "combining",
+"meaning": "gold",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "auri",
+"kind": "combining",
+"meaning": "gold",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5,
+"link": "i"
+},
+{
+"text": "argent",
+"kind": "combining",
+"meaning": "silver",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "cupri",
+"kind": "combining",
+"meaning": "copper",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "plum",
+"kind": "combining",
+"meaning": "lead, feather",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "pond",
+"kind": "combining",
+"meaning": "weight",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "vect",
+"kind": "combining",
+"meaning": "carry, vector",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "vector",
+"kind": "combining",
+"meaning": "carrier, direction",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "quant",
+"kind": "combining",
+"meaning": "how much, amount",
+"origin": "latin",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "quanta",
+"kind": "combining",
+"meaning": "amounts, packets",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "qubit",
+"kind": "combining",
+"meaning": "quantum bit",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "mens",
+"kind": "combining",
+"meaning": "mind",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "ment",
+"kind": "combining",
+"meaning": "mind",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "mente",
+"kind": "combining",
+"meaning": "mind",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "anima",
+"kind": "combining",
+"meaning": "soul, breath",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "spiri",
+"kind": "combining",
+"meaning": "breath, spirit",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "cerebra",
+"kind": "combining",
+"meaning": "brain",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "cereb",
+"kind": "combining",
+"meaning": "brain",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "sapi",
+"kind": "combining",
+"meaning": "wise, taste",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "sapien",
+"kind": "combining",
+"meaning": "wise",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "sapient",
+"kind": "combining",
+"meaning": "wise, thinking",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "sentia",
+"kind": "combining",
+"meaning": "feeling, awareness",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "senti",
+"kind": "combining",
+"meaning": "feel",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "i"
+},
+{
+"text": "sensi",
+"kind": "combining",
+"meaning": "feel, sense",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.5,
+"link": "i"
+},
+{
+"text": "sens",
+"kind": "combining",
+"meaning": "feel, sense",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "intel",
+"kind": "combining",
+"meaning": "between, among",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "intelli",
+"kind": "combining",
+"meaning": "choose between, understand",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "ratio",
+"kind": "combining",
+"meaning": "reason, reckoning",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "cogit",
+"kind": "combining",
+"meaning": "think",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "cogito",
+"kind": "combining",
+"meaning": "I think",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "memor",
+"kind": "combining",
+"meaning": "remember",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "memo",
+"kind": "combining",
+"meaning": "remember",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"business_finance"
+],
+"brand": 0.5,
+"link": "o"
+},
+{
+"text": "reg",
+"kind": "combining",
+"meaning": "rule, king",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "rex",
+"kind": "combining",
+"meaning": "king",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "lex",
+"kind": "combining",
+"meaning": "law, word",
+"origin": "latin",
+"themes": [
+"business_finance",
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "jus",
+"kind": "combining",
+"meaning": "law, right",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "fid",
+"kind": "combining",
+"meaning": "trust, faith",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "fidei",
+"kind": "combining",
+"meaning": "faith",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "fide",
+"kind": "combining",
+"meaning": "trust",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "cred",
+"kind": "combining",
+"meaning": "believe, trust",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "credo",
+"kind": "combining",
+"meaning": "I believe",
+"origin": "latin",
+"themes": [
+"business_finance",
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "fortis",
+"kind": "combining",
+"meaning": "strong",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "forti",
+"kind": "combining",
+"meaning": "strong",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "vigor",
+"kind": "combining",
+"meaning": "strength",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "vigi",
+"kind": "combining",
+"meaning": "watchful",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "vis",
+"kind": "combining",
+"meaning": "see, force",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "visi",
+"kind": "combining",
+"meaning": "see",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "vision",
+"kind": "combining",
+"meaning": "sight, foresight",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "vista",
+"kind": "combining",
+"meaning": "view",
+"origin": "latin",
+"themes": [
+"creative_media",
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "specto",
+"kind": "combining",
+"meaning": "watch, look",
+"origin": "latin",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "spec",
+"kind": "combining",
+"meaning": "look, see",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "specula",
+"kind": "combining",
+"meaning": "watch tower, look",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "scrib",
+"kind": "combining",
+"meaning": "write",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "script",
+"kind": "combining",
+"meaning": "writing",
+"origin": "latin",
+"themes": [
+"creative_media",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "verb",
+"kind": "combining",
+"meaning": "word",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "voca",
+"kind": "combining",
+"meaning": "voice, call",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "vox",
+"kind": "combining",
+"meaning": "voice",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "vocal",
+"kind": "combining",
+"meaning": "voice",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "audi",
+"kind": "combining",
+"meaning": "hear",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "sono",
+"kind": "combining",
+"meaning": "sound",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "son",
+"kind": "combining",
+"meaning": "sound",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "cant",
+"kind": "combining",
+"meaning": "sing",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "cano",
+"kind": "combining",
+"meaning": "sing",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "carmen",
+"kind": "combining",
+"meaning": "song",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "lyra",
+"kind": "combining",
+"meaning": "lyre",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "lyric",
+"kind": "combining",
+"meaning": "song-like",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "arte",
+"kind": "combining",
+"meaning": "art",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "ars",
+"kind": "combining",
+"meaning": "art, skill",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "artis",
+"kind": "combining",
+"meaning": "craftsman",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "fabri",
+"kind": "combining",
+"meaning": "make",
+"origin": "latin",
+"themes": [
+"creative_media",
+"ai_tech"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "fab",
+"kind": "combining",
+"meaning": "make",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "fact",
+"kind": "combining",
+"meaning": "make, do",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "fac",
+"kind": "combining",
+"meaning": "make, do",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "fic",
+"kind": "combining",
+"meaning": "make",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.2
+},
+{
+"text": "creat",
+"kind": "combining",
+"meaning": "make, produce",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "creo",
+"kind": "combining",
+"meaning": "create",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "gener",
+"kind": "combining",
+"meaning": "produce, beget",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "genesis",
+"kind": "combining",
+"meaning": "origin, creation",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "genus",
+"kind": "combining",
+"meaning": "kind, birth",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "genes",
+"kind": "combining",
+"meaning": "origin",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "gen",
+"kind": "combining",
+"meaning": "birth, kind",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "origo",
+"kind": "combining",
+"meaning": "origin",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "prim",
+"kind": "combining",
+"meaning": "first",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "prima",
+"kind": "combining",
+"meaning": "first",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "primo",
+"kind": "combining",
+"meaning": "first",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "primus",
+"kind": "combining",
+"meaning": "first",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "prime",
+"kind": "combining",
+"meaning": "first, best",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "pri",
+"kind": "combining",
+"meaning": "first",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "alt",
+"kind": "combining",
+"meaning": "high",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "alti",
+"kind": "combining",
+"meaning": "high",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "alto",
+"kind": "combining",
+"meaning": "high",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "sum",
+"kind": "combining",
+"meaning": "highest, sum",
+"origin": "latin",
+"themes": [
+"business_finance",
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "summa",
+"kind": "combining",
+"meaning": "highest, whole",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "apex",
+"kind": "combining",
+"meaning": "top, peak",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "vertex",
+"kind": "combining",
+"meaning": "top, turning point",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "zenith",
+"kind": "combining",
+"meaning": "highest point",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "acme",
+"kind": "combining",
+"meaning": "peak",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "culmen",
+"kind": "combining",
+"meaning": "peak",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "cume",
+"kind": "combining",
+"meaning": "peak",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "cap",
+"kind": "combining",
+"meaning": "head",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "capi",
+"kind": "combining",
+"meaning": "head",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "capita",
+"kind": "combining",
+"meaning": "heads",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "cardi",
+"kind": "combining",
+"meaning": "heart",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "corp",
+"kind": "combining",
+"meaning": "body",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "corpus",
+"kind": "combining",
+"meaning": "body",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "medi",
+"kind": "combining",
+"meaning": "middle",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5,
+"link": "i"
+},
+{
+"text": "mediu",
+"kind": "combining",
+"meaning": "middle",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "medio",
+"kind": "combining",
+"meaning": "middle",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3,
+"link": "o"
+},
+{
+"text": "centri",
+"kind": "combining",
+"meaning": "center",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "centro",
+"kind": "combining",
+"meaning": "center",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "o"
+},
+{
+"text": "cent",
+"kind": "combining",
+"meaning": "hundred",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "milli",
+"kind": "combining",
+"meaning": "thousand",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "uni",
+"kind": "combining",
+"meaning": "one",
+"origin": "latin",
+"themes": [
+"business_finance",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "unit",
+"kind": "combining",
+"meaning": "one, single",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "bi",
+"kind": "combining",
+"meaning": "two",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "duo",
+"kind": "combining",
+"meaning": "two",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "tri",
+"kind": "combining",
+"meaning": "three",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "quad",
+"kind": "combining",
+"meaning": "four",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "quin",
+"kind": "combining",
+"meaning": "five",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "septi",
+"kind": "combining",
+"meaning": "seven",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "octo",
+"kind": "combining",
+"meaning": "eight",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "nona",
+"kind": "combining",
+"meaning": "nine",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "deci",
+"kind": "combining",
+"meaning": "tenth",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "multi",
+"kind": "combining",
+"meaning": "many",
+"origin": "latin",
+"themes": [
+"business_finance",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "pluri",
+"kind": "combining",
+"meaning": "many",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "semi",
+"kind": "combining",
+"meaning": "half",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "demi",
+"kind": "combining",
+"meaning": "half",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "hemi",
+"kind": "combining",
+"meaning": "half",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "sesqui",
+"kind": "combining",
+"meaning": "one and a half",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.1
+},
+{
+"text": "ambi",
+"kind": "combining",
+"meaning": "both",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "ante",
+"kind": "combining",
+"meaning": "before",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "pre",
+"kind": "combining",
+"meaning": "before",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "post",
+"kind": "combining",
+"meaning": "after",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "retro",
+"kind": "combining",
+"meaning": "backward",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "ultra",
+"kind": "combining",
+"meaning": "beyond",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "super",
+"kind": "combining",
+"meaning": "above, over",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "supra",
+"kind": "combining",
+"meaning": "above",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "sur",
+"kind": "combining",
+"meaning": "over",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "trans",
+"kind": "combining",
+"meaning": "across, beyond",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "inter",
+"kind": "combining",
+"meaning": "between",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "intra",
+"kind": "combining",
+"meaning": "within",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "intro",
+"kind": "combining",
+"meaning": "inward",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "extra",
+"kind": "combining",
+"meaning": "outside, beyond",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "extro",
+"kind": "combining",
+"meaning": "outward",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "circum",
+"kind": "combining",
+"meaning": "around",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "contra",
+"kind": "combining",
+"meaning": "against",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "counter",
+"kind": "combining",
+"meaning": "against",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "infra",
+"kind": "combining",
+"meaning": "below, beneath",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "sub",
+"kind": "combining",
+"meaning": "under",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "subter",
+"kind": "combining",
+"meaning": "beneath",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "ob",
+"kind": "combining",
+"meaning": "against, toward",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.1
+},
+{
+"text": "per",
+"kind": "combining",
+"meaning": "through",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "pro",
+"kind": "combining",
+"meaning": "forward, for",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "re",
+"kind": "combining",
+"meaning": "again, back",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "de",
+"kind": "combining",
+"meaning": "down, from",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "dis",
+"kind": "combining",
+"meaning": "apart",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "ex",
+"kind": "combining",
+"meaning": "out, from",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "in",
+"kind": "combining",
+"meaning": "in, into",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "com",
+"kind": "combining",
+"meaning": "with, together",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "con",
+"kind": "combining",
+"meaning": "with, together",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "co",
+"kind": "combining",
+"meaning": "with, together",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "col",
+"kind": "combining",
+"meaning": "with",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "cor",
+"kind": "combining",
+"meaning": "with",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "ad",
+"kind": "combining",
+"meaning": "toward",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ab",
+"kind": "combining",
+"meaning": "away",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "a",
+"kind": "combining",
+"meaning": "not, without",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "anti",
+"kind": "combining",
+"meaning": "against",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.1
+},
+{
+"text": "apo",
+"kind": "combining",
+"meaning": "away from",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "arch",
+"kind": "combining",
+"meaning": "first, chief",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "mini",
+"kind": "combining",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "maxi",
+"kind": "combining",
+"meaning": "largest",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "maxim",
+"kind": "combining",
+"meaning": "greatest",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "opti",
+"kind": "combining",
+"meaning": "best",
+"origin": "latin",
+"themes": [
+"business_finance",
+"ai_tech"
+],
+"brand": 0.7,
+"link": "i"
+},
+{
+"text": "optim",
+"kind": "combining",
+"meaning": "best",
+"origin": "latin",
+"themes": [
+"business_finance",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "ultim",
+"kind": "combining",
+"meaning": "last, final",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "ultima",
+"kind": "combining",
+"meaning": "last, final",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "omega",
+"kind": "combining",
+"meaning": "last letter, end",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "alpha",
+"kind": "combining",
+"meaning": "first letter, beginning",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.85
+},
+{
+"text": "beta",
+"kind": "combining",
+"meaning": "second letter, test",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "gamma",
+"kind": "combining",
+"meaning": "third letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "delta",
+"kind": "combining",
+"meaning": "fourth letter, change",
+"origin": "latin",
+"themes": [
+"science_math",
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "sigma",
+"kind": "combining",
+"meaning": "sum, letter",
+"origin": "latin",
+"themes": [
+"science_math",
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "theta",
+"kind": "combining",
+"meaning": "eighth letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "kappa",
+"kind": "combining",
+"meaning": "tenth letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "lambda",
+"kind": "combining",
+"meaning": "eleventh letter, function",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "zeta",
+"kind": "combining",
+"meaning": "sixth letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "epsilon",
+"kind": "combining",
+"meaning": "small quantity",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "omicron",
+"kind": "combining",
+"meaning": "small o",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "rho",
+"kind": "combining",
+"meaning": "density, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "tau",
+"kind": "combining",
+"meaning": "time constant, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "phi",
+"kind": "combining",
+"meaning": "golden ratio, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "psi",
+"kind": "combining",
+"meaning": "wavefunction, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "chi",
+"kind": "combining",
+"meaning": "energy, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "eta",
+"kind": "combining",
+"meaning": "efficiency, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "iota",
+"kind": "combining",
+"meaning": "tiny amount",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "mu",
+"kind": "combining",
+"meaning": "micro, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "nu",
+"kind": "combining",
+"meaning": "frequency, letter",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "xi",
+"kind": "combining",
+"meaning": "letter, random variable",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "pi",
+"kind": "combining",
+"meaning": "circle constant",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "ver",
+"kind": "root",
+"meaning": "true, spring",
+"origin": "latin",
+"themes": [
+"mind_knowledge",
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "lumin",
+"kind": "root",
+"meaning": "light",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "lucid",
+"kind": "root",
+"meaning": "clear, shining",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "lumen",
+"kind": "root",
+"meaning": "light unit",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "lux",
+"kind": "root",
+"meaning": "light",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "nitid",
+"kind": "root",
+"meaning": "shining",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "splend",
+"kind": "root",
+"meaning": "shining",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "radi",
+"kind": "root",
+"meaning": "ray, spoke",
+"origin": "latin",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "radius",
+"kind": "root",
+"meaning": "ray, spoke",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "radian",
+"kind": "root",
+"meaning": "ray measure",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "ray",
+"kind": "root",
+"meaning": "beam",
+"origin": "latin",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "aura",
+"kind": "root",
+"meaning": "breeze, glow",
+"origin": "latin",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "vita",
+"kind": "root",
+"meaning": "life",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "viv",
+"kind": "root",
+"meaning": "live",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "anim",
+"kind": "root",
+"meaning": "living, soul",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "nat",
+"kind": "root",
+"meaning": "born, nature",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "natur",
+"kind": "root",
+"meaning": "nature",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "nasc",
+"kind": "root",
+"meaning": "born",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "flor",
+"kind": "root",
+"meaning": "flower",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "flora",
+"kind": "root",
+"meaning": "flower, plants",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "fauna",
+"kind": "root",
+"meaning": "animals",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "folio",
+"kind": "root",
+"meaning": "leaf, page",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "foli",
+"kind": "root",
+"meaning": "leaf",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "arbor",
+"kind": "root",
+"meaning": "tree",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "dendr",
+"kind": "root",
+"meaning": "tree",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "silva",
+"kind": "root",
+"meaning": "forest",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "sylv",
+"kind": "root",
+"meaning": "forest",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "nemo",
+"kind": "root",
+"meaning": "grove, wood",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "mont",
+"kind": "root",
+"meaning": "mountain",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "monte",
+"kind": "root",
+"meaning": "mountain",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "alp",
+"kind": "root",
+"meaning": "high mountain",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "alpine",
+"kind": "root",
+"meaning": "mountain-like",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "petra",
+"kind": "root",
+"meaning": "rock",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "saxo",
+"kind": "root",
+"meaning": "rock",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "lapis",
+"kind": "root",
+"meaning": "stone",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "gemma",
+"kind": "root",
+"meaning": "gem, bud",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "gem",
+"kind": "root",
+"meaning": "jewel",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "crystal",
+"kind": "root",
+"meaning": "clear ice, mineral",
+"origin": "latin",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "cristal",
+"kind": "root",
+"meaning": "clear ice",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "glaci",
+"kind": "root",
+"meaning": "ice",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "nivi",
+"kind": "root",
+"meaning": "snow",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3,
+"link": "i"
+},
+{
+"text": "nix",
+"kind": "root",
+"meaning": "snow",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "pluvi",
+"kind": "root",
+"meaning": "rain",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2,
+"link": "i"
+},
+{
+"text": "tempest",
+"kind": "root",
+"meaning": "storm",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "aer",
+"kind": "root",
+"meaning": "air",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "aether",
+"kind": "root",
+"meaning": "upper air, ether",
+"origin": "latin",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "ether",
+"kind": "root",
+"meaning": "upper air, ether",
+"origin": "latin",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "spirit",
+"kind": "root",
+"meaning": "breath, spirit",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "flam",
+"kind": "root",
+"meaning": "flame",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "flamma",
+"kind": "root",
+"meaning": "flame",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "ember",
+"kind": "root",
+"meaning": "glowing coal",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "cinder",
+"kind": "root",
+"meaning": "ash",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.1
+},
+{
+"text": "ardent",
+"kind": "root",
+"meaning": "burning, passionate",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "ard",
+"kind": "root",
+"meaning": "burn",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "calor",
+"kind": "root",
+"meaning": "heat",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "calid",
+"kind": "root",
+"meaning": "warm",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "frigo",
+"kind": "root",
+"meaning": "cold",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "gel",
+"kind": "root",
+"meaning": "freeze",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "liqu",
+"kind": "root",
+"meaning": "flow, liquid",
+"origin": "latin",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "fluid",
+"kind": "root",
+"meaning": "flowing",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "fluo",
+"kind": "root",
+"meaning": "flow",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "flux",
+"kind": "root",
+"meaning": "flow",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "fluent",
+"kind": "root",
+"meaning": "flowing",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "rivus",
+"kind": "root",
+"meaning": "stream",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "amnis",
+"kind": "root",
+"meaning": "river",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "mar",
+"kind": "root",
+"meaning": "sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "marina",
+"kind": "root",
+"meaning": "sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "pelag",
+"kind": "root",
+"meaning": "open sea",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "naut",
+"kind": "root",
+"meaning": "sailor",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "nauti",
+"kind": "root",
+"meaning": "sailor",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4,
+"link": "i"
+},
+{
+"text": "nav",
+"kind": "root",
+"meaning": "ship",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "navi",
+"kind": "root",
+"meaning": "ship, guide",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"nature_energy"
+],
+"brand": 0.6,
+"link": "i"
+},
+{
+"text": "navig",
+"kind": "root",
+"meaning": "steer",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "vela",
+"kind": "root",
+"meaning": "sail",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "velo",
+"kind": "root",
+"meaning": "speed, sail",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6,
+"link": "o"
+},
+{
+"text": "veloc",
+"kind": "root",
+"meaning": "speed",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "celer",
+"kind": "root",
+"meaning": "swift",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "rapid",
+"kind": "root",
+"meaning": "quick",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "cita",
+"kind": "root",
+"meaning": "swift",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "mobil",
+"kind": "root",
+"meaning": "movable",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "mov",
+"kind": "root",
+"meaning": "move",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "motio",
+"kind": "root",
+"meaning": "movement",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "motor",
+"kind": "root",
+"meaning": "mover",
+"origin": "latin",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "loco",
+"kind": "root",
+"meaning": "place, move",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "locus",
+"kind": "root",
+"meaning": "place",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "loc",
+"kind": "root",
+"meaning": "place",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "topo",
+"kind": "root",
+"meaning": "place",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "situ",
+"kind": "root",
+"meaning": "place, site",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "nord",
+"kind": "root",
+"meaning": "north",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "north",
+"kind": "root",
+"meaning": "north",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "sud",
+"kind": "root",
+"meaning": "south",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "ost",
+"kind": "root",
+"meaning": "east",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.1
+},
+{
+"text": "west",
+"kind": "root",
+"meaning": "west",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "orient",
+"kind": "root",
+"meaning": "east, to find one's bearings",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "zeph",
+"kind": "root",
+"meaning": "west wind",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "aeolus",
+"kind": "root",
+"meaning": "wind god",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "ab",
+"kind": "prefix",
+"meaning": "away from",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.1
+},
+{
+"text": "hyp",
+"kind": "prefix",
+"meaning": "under",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.1
+},
+{
+"text": "ology",
+"kind": "suffix",
+"meaning": "study of",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "onomy",
+"kind": "suffix",
+"meaning": "system of laws",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "ism",
+"kind": "suffix",
+"meaning": "practice, doctrine",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ist",
+"kind": "suffix",
+"meaning": "one who does",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ic",
+"kind": "suffix",
+"meaning": "relating to",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "ics",
+"kind": "suffix",
+"meaning": "study of",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "ica",
+"kind": "suffix",
+"meaning": "things of, matters of",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "oid",
+"kind": "suffix",
+"meaning": "resembling",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "ode",
+"kind": "suffix",
+"meaning": "way, path",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "onic",
+"kind": "suffix",
+"meaning": "relating to",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "tron",
+"kind": "suffix",
+"meaning": "instrument",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "tronic",
+"kind": "suffix",
+"meaning": "electronic",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "tronix",
+"kind": "suffix",
+"meaning": "electronics",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "gen",
+"kind": "suffix",
+"meaning": "producer, born",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "genic",
+"kind": "suffix",
+"meaning": "producing",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "graph",
+"kind": "suffix",
+"meaning": "writer, drawer",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "graphy",
+"kind": "suffix",
+"meaning": "writing",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "gram",
+"kind": "suffix",
+"meaning": "message, writing",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "meter",
+"kind": "suffix",
+"meaning": "measure",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "metry",
+"kind": "suffix",
+"meaning": "measurement",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "nomy",
+"kind": "suffix",
+"meaning": "law",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "phile",
+"kind": "suffix",
+"meaning": "lover",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "phone",
+"kind": "suffix",
+"meaning": "sound",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "phonic",
+"kind": "suffix",
+"meaning": "sound-related",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "scope",
+"kind": "suffix",
+"meaning": "viewer",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "sophy",
+"kind": "suffix",
+"meaning": "wisdom",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "sphere",
+"kind": "suffix",
+"meaning": "globe",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "thesis",
+"kind": "suffix",
+"meaning": "setting",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ize",
+"kind": "suffix",
+"meaning": "to make",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "yze",
+"kind": "suffix",
+"meaning": "to loosen",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "sis",
+"kind": "suffix",
+"meaning": "process, state",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "sys",
+"kind": "suffix",
+"meaning": "system",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "ast",
+"kind": "suffix",
+"meaning": "doer",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ax",
+"kind": "suffix",
+"meaning": "axis, doer",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "ex",
+"kind": "suffix",
+"meaning": "out",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "ix",
+"kind": "suffix",
+"meaning": "doer, point",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "yx",
+"kind": "suffix",
+"meaning": "doer",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "on",
+"kind": "suffix",
+"meaning": "particle, unit",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "ion",
+"kind": "suffix",
+"meaning": "moving particle",
+"origin": "greek",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "eon",
+"kind": "suffix",
+"meaning": "age",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "aeon",
+"kind": "suffix",
+"meaning": "age, eternity",
+"origin": "greek",
+"themes": [
+"science_math",
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "ia",
+"kind": "suffix",
+"meaning": "place, quality",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "ium",
+"kind": "suffix",
+"meaning": "substance",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "us",
+"kind": "suffix",
+"meaning": "male ending",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "a",
+"kind": "suffix",
+"meaning": "feminine ending",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ify",
+"kind": "suffix",
+"meaning": "to make",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "ity",
+"kind": "suffix",
+"meaning": "state of",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ive",
+"kind": "suffix",
+"meaning": "having the nature",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "ate",
+"kind": "suffix",
+"meaning": "to make, act",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ation",
+"kind": "suffix",
+"meaning": "process",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ator",
+"kind": "suffix",
+"meaning": "doer",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "or",
+"kind": "suffix",
+"meaning": "doer",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "er",
+"kind": "suffix",
+"meaning": "doer",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "ar",
+"kind": "suffix",
+"meaning": "relating to",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "al",
+"kind": "suffix",
+"meaning": "relating to",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "an",
+"kind": "suffix",
+"meaning": "belonging to",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "ian",
+"kind": "suffix",
+"meaning": "belonging to",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "ine",
+"kind": "suffix",
+"meaning": "relating to",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "ile",
+"kind": "suffix",
+"meaning": "capable of",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "ous",
+"kind": "suffix",
+"meaning": "full of",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ent",
+"kind": "suffix",
+"meaning": "being, doing",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ant",
+"kind": "suffix",
+"meaning": "doer, being",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ence",
+"kind": "suffix",
+"meaning": "state, quality",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ance",
+"kind": "suffix",
+"meaning": "state, quality",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ency",
+"kind": "suffix",
+"meaning": "state, quality",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ancy",
+"kind": "suffix",
+"meaning": "state, quality",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "ure",
+"kind": "suffix",
+"meaning": "result, process",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ment",
+"kind": "suffix",
+"meaning": "result, means",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "io",
+"kind": "suffix",
+"meaning": "small, short",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "ico",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "ora",
+"kind": "suffix",
+"meaning": "things",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "ura",
+"kind": "suffix",
+"meaning": "state",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "ula",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "ule",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "ulum",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "ette",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.2
+},
+{
+"text": "et",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "let",
+"kind": "suffix",
+"meaning": "small",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "ling",
+"kind": "suffix",
+"meaning": "young, small",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "ly",
+"kind": "suffix",
+"meaning": "in manner",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.1
+},
+{
+"text": "ful",
+"kind": "suffix",
+"meaning": "full of",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "less",
+"kind": "suffix",
+"meaning": "without",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.1
+},
+{
+"text": "ness",
+"kind": "suffix",
+"meaning": "state of",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.1
+},
+{
+"text": "ship",
+"kind": "suffix",
+"meaning": "state, skill",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "hood",
+"kind": "suffix",
+"meaning": "state of",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.1
+},
+{
+"text": "wise",
+"kind": "suffix",
+"meaning": "manner, wise",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "ery",
+"kind": "suffix",
+"meaning": "place of",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "ry",
+"kind": "suffix",
+"meaning": "place of",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "spark",
+"kind": "word",
+"meaning": "small fire, ignition",
+"origin": "english",
+"themes": [
+"ai_tech",
+"nature_energy",
+"creative_media"
+],
+"brand": 0.9
+},
+{
+"text": "pulse",
+"kind": "word",
+"meaning": "beat, rhythm",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math",
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "nova",
+"kind": "word",
+"meaning": "new star",
+"origin": "english",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.9
+},
+{
+"text": "quasar",
+"kind": "word",
+"meaning": "distant bright object",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "orbit",
+"kind": "word",
+"meaning": "path around",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "vortex",
+"kind": "word",
+"meaning": "whirl",
+"origin": "english",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "prism",
+"kind": "word",
+"meaning": "light splitter",
+"origin": "english",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.85
+},
+{
+"text": "lens",
+"kind": "word",
+"meaning": "focus glass",
+"origin": "english",
+"themes": [
+"science_math",
+"creative_media",
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "focus",
+"kind": "word",
+"meaning": "center point",
+"origin": "english",
+"themes": [
+"mind_knowledge",
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "beam",
+"kind": "word",
+"meaning": "ray",
+"origin": "english",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "glow",
+"kind": "word",
+"meaning": "soft light",
+"origin": "english",
+"themes": [
+"creative_media",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "gleam",
+"kind": "word",
+"meaning": "flash of light",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "shine",
+"kind": "word",
+"meaning": "give light",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "bright",
+"kind": "word",
+"meaning": "full of light",
+"origin": "english",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "clear",
+"kind": "word",
+"meaning": "bright, plain",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "sharp",
+"kind": "word",
+"meaning": "keen",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "keen",
+"kind": "word",
+"meaning": "sharp, eager",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "wise",
+"kind": "word",
+"meaning": "having wisdom",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "sage",
+"kind": "word",
+"meaning": "wise one",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.8
+},
+{
+"text": "savant",
+"kind": "word",
+"meaning": "learned person",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "scholar",
+"kind": "word",
+"meaning": "learned person",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "mentor",
+"kind": "word",
+"meaning": "wise guide",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "tutor",
+"kind": "word",
+"meaning": "teacher",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "guide",
+"kind": "word",
+"meaning": "leader, show the way",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "pilot",
+"kind": "word",
+"meaning": "one who steers",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "helm",
+"kind": "word",
+"meaning": "steering wheel",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "rudder",
+"kind": "word",
+"meaning": "steering blade",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3
+},
+{
+"text": "compass",
+"kind": "word",
+"meaning": "direction finder",
+"origin": "english",
+"themes": [
+"mind_knowledge",
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "anchor",
+"kind": "word",
+"meaning": "hold fast",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "beacon",
+"kind": "word",
+"meaning": "signal fire",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "signal",
+"kind": "word",
+"meaning": "sign, cue",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "cipher",
+"kind": "word",
+"meaning": "code",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "code",
+"kind": "word",
+"meaning": "system of signs",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "logic",
+"kind": "word",
+"meaning": "reasoning",
+"origin": "english",
+"themes": [
+"ai_tech",
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "reason",
+"kind": "word",
+"meaning": "logic, cause",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "think",
+"kind": "word",
+"meaning": "use the mind",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "thought",
+"kind": "word",
+"meaning": "idea",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "idea",
+"kind": "word",
+"meaning": "notion",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "notion",
+"kind": "word",
+"meaning": "idea, concept",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "concept",
+"kind": "word",
+"meaning": "abstract idea",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "insight",
+"kind": "word",
+"meaning": "deep understanding",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.8
+},
+{
+"text": "intuit",
+"kind": "word",
+"meaning": "sense directly",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "wit",
+"kind": "word",
+"meaning": "quick mind",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "mind",
+"kind": "word",
+"meaning": "thinking self",
+"origin": "english",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "brain",
+"kind": "word",
+"meaning": "thinking organ",
+"origin": "english",
+"themes": [
+"mind_knowledge",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "neural",
+"kind": "word",
+"meaning": "of nerves",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "model",
+"kind": "word",
+"meaning": "representation",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "agent",
+"kind": "word",
+"meaning": "actor, doer",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "bot",
+"kind": "word",
+"meaning": "robot",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "robot",
+"kind": "word",
+"meaning": "automaton",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "droid",
+"kind": "word",
+"meaning": "android",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "cyborg",
+"kind": "word",
+"meaning": "part machine",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "mecha",
+"kind": "word",
+"meaning": "machine",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "machine",
+"kind": "word",
+"meaning": "device",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "engine",
+"kind": "word",
+"meaning": "motor",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "motor",
+"kind": "word",
+"meaning": "drive",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "gear",
+"kind": "word",
+"meaning": "cog",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "cog",
+"kind": "word",
+"meaning": "tooth wheel",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "chip",
+"kind": "word",
+"meaning": "small piece, circuit",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "silicon",
+"kind": "word",
+"meaning": "chip material",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "circuit",
+"kind": "word",
+"meaning": "loop path",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "wire",
+"kind": "word",
+"meaning": "thin cable",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "node",
+"kind": "word",
+"meaning": "point of connection",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "net",
+"kind": "word",
+"meaning": "network, mesh",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "web",
+"kind": "word",
+"meaning": "network",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "mesh",
+"kind": "word",
+"meaning": "net",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "grid",
+"kind": "word",
+"meaning": "lattice",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "link",
+"kind": "word",
+"meaning": "connect",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "sync",
+"kind": "word",
+"meaning": "in time",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "stack",
+"kind": "word",
+"meaning": "pile",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "cloud",
+"kind": "word",
+"meaning": "mass in sky, online",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "data",
+"kind": "word",
+"meaning": "facts",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "byte",
+"kind": "word",
+"meaning": "eight bits",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "bit",
+"kind": "word",
+"meaning": "small piece",
+"origin": "english",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "pixel",
+"kind": "word",
+"meaning": "picture element",
+"origin": "english",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "vector",
+"kind": "word",
+"meaning": "direction",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "matrix",
+"kind": "word",
+"meaning": "grid of numbers",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "tensor",
+"kind": "word",
+"meaning": "stretching entity",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "graph",
+"kind": "word",
+"meaning": "network of nodes",
+"origin": "english",
+"themes": [
+"ai_tech",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "tree",
+"kind": "word",
+"meaning": "branching structure",
+"origin": "english",
+"themes": [
+"ai_tech",
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "leaf",
+"kind": "word",
+"meaning": "tree part",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "root",
+"kind": "word",
+"meaning": "origin, base",
+"origin": "english",
+"themes": [
+"ai_tech",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "seed",
+"kind": "word",
+"meaning": "origin of growth",
+"origin": "english",
+"themes": [
+"nature_energy",
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "sprout",
+"kind": "word",
+"meaning": "new growth",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "bloom",
+"kind": "word",
+"meaning": "flower, flourish",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "grove",
+"kind": "word",
+"meaning": "small wood",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "glade",
+"kind": "word",
+"meaning": "clearing",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "meadow",
+"kind": "word",
+"meaning": "grassland",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "river",
+"kind": "word",
+"meaning": "stream",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "brook",
+"kind": "word",
+"meaning": "small stream",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "creek",
+"kind": "word",
+"meaning": "small stream",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "delta",
+"kind": "word",
+"meaning": "river mouth",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "tide",
+"kind": "word",
+"meaning": "sea rise",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "wave",
+"kind": "word",
+"meaning": "surge",
+"origin": "english",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "surge",
+"kind": "word",
+"meaning": "rush",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "current",
+"kind": "word",
+"meaning": "flow",
+"origin": "english",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "ripple",
+"kind": "word",
+"meaning": "small wave",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "drift",
+"kind": "word",
+"meaning": "slow movement",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "breeze",
+"kind": "word",
+"meaning": "gentle wind",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "gust",
+"kind": "word",
+"meaning": "puff of wind",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "zephyr",
+"kind": "word",
+"meaning": "west wind",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "storm",
+"kind": "word",
+"meaning": "tempest",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "thunder",
+"kind": "word",
+"meaning": "loud sound",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "lightning",
+"kind": "word",
+"meaning": "flash",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "volt",
+"kind": "word",
+"meaning": "unit of potential",
+"origin": "english",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "watt",
+"kind": "word",
+"meaning": "unit of power",
+"origin": "english",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "amp",
+"kind": "word",
+"meaning": "unit of current",
+"origin": "english",
+"themes": [
+"nature_energy",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "ohm",
+"kind": "word",
+"meaning": "unit of resistance",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "joule",
+"kind": "word",
+"meaning": "unit of energy",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "tesla",
+"kind": "word",
+"meaning": "unit of field",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "solar",
+"kind": "word",
+"meaning": "of the sun",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "lunar",
+"kind": "word",
+"meaning": "of the moon",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "stellar",
+"kind": "word",
+"meaning": "of the stars",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "astral",
+"kind": "word",
+"meaning": "of the stars",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "cosmic",
+"kind": "word",
+"meaning": "of the cosmos",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "galaxy",
+"kind": "word",
+"meaning": "star system",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "nebula",
+"kind": "word",
+"meaning": "cloud of stars",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "comet",
+"kind": "word",
+"meaning": "icy visitor",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "meteor",
+"kind": "word",
+"meaning": "shooting star",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "planet",
+"kind": "word",
+"meaning": "wandering body",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "atom",
+"kind": "word",
+"meaning": "indivisible unit",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "ion",
+"kind": "word",
+"meaning": "charged particle",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "photon",
+"kind": "word",
+"meaning": "light particle",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "quark",
+"kind": "word",
+"meaning": "particle",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "quantum",
+"kind": "word",
+"meaning": "discrete amount",
+"origin": "english",
+"themes": [
+"science_math",
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "proton",
+"kind": "word",
+"meaning": "positive particle",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "neutron",
+"kind": "word",
+"meaning": "neutral particle",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "fusion",
+"kind": "word",
+"meaning": "joining",
+"origin": "english",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "fission",
+"kind": "word",
+"meaning": "splitting",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.2
+},
+{
+"text": "entropy",
+"kind": "word",
+"meaning": "disorder",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "axiom",
+"kind": "word",
+"meaning": "accepted truth",
+"origin": "english",
+"themes": [
+"mind_knowledge",
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "theorem",
+"kind": "word",
+"meaning": "proven statement",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "lemma",
+"kind": "word",
+"meaning": "helping proof",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.8
+},
+{
+"text": "proof",
+"kind": "word",
+"meaning": "evidence",
+"origin": "english",
+"themes": [
+"science_math",
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "sum",
+"kind": "word",
+"meaning": "total",
+"origin": "english",
+"themes": [
+"science_math",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "zero",
+"kind": "word",
+"meaning": "nothing",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "unity",
+"kind": "word",
+"meaning": "oneness",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "infinity",
+"kind": "word",
+"meaning": "endless",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "limit",
+"kind": "word",
+"meaning": "boundary",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "curve",
+"kind": "word",
+"meaning": "bend",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "angle",
+"kind": "word",
+"meaning": "corner",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "arc",
+"kind": "word",
+"meaning": "curve",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "vertex",
+"kind": "word",
+"meaning": "corner",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "plane",
+"kind": "word",
+"meaning": "flat surface",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "point",
+"kind": "word",
+"meaning": "dot",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "line",
+"kind": "word",
+"meaning": "stroke",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "ratio",
+"kind": "word",
+"meaning": "proportion",
+"origin": "english",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "index",
+"kind": "word",
+"meaning": "pointer, list",
+"origin": "english",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "metric",
+"kind": "word",
+"meaning": "measure",
+"origin": "english",
+"themes": [
+"business_finance",
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "scale",
+"kind": "word",
+"meaning": "ladder, measure",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "trend",
+"kind": "word",
+"meaning": "direction",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "yield",
+"kind": "word",
+"meaning": "return",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "asset",
+"kind": "word",
+"meaning": "valuable thing",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "equity",
+"kind": "word",
+"meaning": "fairness, ownership",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "fund",
+"kind": "word",
+"meaning": "stock of money",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "capital",
+"kind": "word",
+"meaning": "wealth, head",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "merit",
+"kind": "word",
+"meaning": "worth",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "value",
+"kind": "word",
+"meaning": "worth",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "worth",
+"kind": "word",
+"meaning": "value",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "trade",
+"kind": "word",
+"meaning": "exchange",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "market",
+"kind": "word",
+"meaning": "place of trade",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "forum",
+"kind": "word",
+"meaning": "public square",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "agora",
+"kind": "word",
+"meaning": "marketplace",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "vendor",
+"kind": "word",
+"meaning": "seller",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "bridge",
+"kind": "word",
+"meaning": "crossing",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "crest",
+"kind": "word",
+"meaning": "top",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "summit",
+"kind": "word",
+"meaning": "top",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "peak",
+"kind": "word",
+"meaning": "top",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "apex",
+"kind": "word",
+"meaning": "top",
+"origin": "english",
+"themes": [
+"business_finance"
+],
+"brand": 0.8
+},
+{
+"text": "ridge",
+"kind": "word",
+"meaning": "crest",
+"origin": "english",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "vista",
+"kind": "word",
+"meaning": "view",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "canvas",
+"kind": "word",
+"meaning": "painting cloth",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.8
+},
+{
+"text": "palette",
+"kind": "word",
+"meaning": "colors",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.8
+},
+{
+"text": "hue",
+"kind": "word",
+"meaning": "color",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "tint",
+"kind": "word",
+"meaning": "light color",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "tone",
+"kind": "word",
+"meaning": "sound, color",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "shade",
+"kind": "word",
+"meaning": "dim",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "frame",
+"kind": "word",
+"meaning": "border",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "sketch",
+"kind": "word",
+"meaning": "rough drawing",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "draft",
+"kind": "word",
+"meaning": "rough form",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "motif",
+"kind": "word",
+"meaning": "theme",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "verse",
+"kind": "word",
+"meaning": "poetry",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "rhyme",
+"kind": "word",
+"meaning": "echo of sound",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "rhythm",
+"kind": "word",
+"meaning": "beat",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "tempo",
+"kind": "word",
+"meaning": "speed of music",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "chord",
+"kind": "word",
+"meaning": "notes together",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "melody",
+"kind": "word",
+"meaning": "tune",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "lyric",
+"kind": "word",
+"meaning": "song words",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "echo",
+"kind": "word",
+"meaning": "repeat sound",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "muse",
+"kind": "word",
+"meaning": "inspirer",
+"origin": "english",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.9
+},
+{
+"text": "story",
+"kind": "word",
+"meaning": "tale",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "saga",
+"kind": "word",
+"meaning": "long tale",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "fable",
+"kind": "word",
+"meaning": "tale",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "myth",
+"kind": "word",
+"meaning": "ancient tale",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "legend",
+"kind": "word",
+"meaning": "famous tale",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "quest",
+"kind": "word",
+"meaning": "search",
+"origin": "english",
+"themes": [
+"creative_media",
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "journey",
+"kind": "word",
+"meaning": "trip",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "voyage",
+"kind": "word",
+"meaning": "sea trip",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "scene",
+"kind": "word",
+"meaning": "view",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "stage",
+"kind": "word",
+"meaning": "platform",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "studio",
+"kind": "word",
+"meaning": "workplace",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "atelier",
+"kind": "word",
+"meaning": "workshop",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "loom",
+"kind": "word",
+"meaning": "weaving frame",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "weave",
+"kind": "word",
+"meaning": "interlace",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "thread",
+"kind": "word",
+"meaning": "strand",
+"origin": "english",
+"themes": [
+"creative_media",
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "fiber",
+"kind": "word",
+"meaning": "thread",
+"origin": "english",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "fabric",
+"kind": "word",
+"meaning": "cloth",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "craft",
+"kind": "word",
+"meaning": "skill",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "forge",
+"kind": "word",
+"meaning": "workshop",
+"origin": "english",
+"themes": [
+"creative_media",
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "anvil",
+"kind": "word",
+"meaning": "smith's block",
+"origin": "english",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "vox",
+"kind": "word",
+"meaning": "voice",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "lumen",
+"kind": "word",
+"meaning": "light",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "terra",
+"kind": "word",
+"meaning": "earth",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "aqua",
+"kind": "word",
+"meaning": "water",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "ignis",
+"kind": "word",
+"meaning": "fire",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "ventus",
+"kind": "word",
+"meaning": "wind",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "caelum",
+"kind": "word",
+"meaning": "sky",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "stella",
+"kind": "word",
+"meaning": "star",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "astra",
+"kind": "word",
+"meaning": "stars",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "sidus",
+"kind": "word",
+"meaning": "star",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "mundus",
+"kind": "word",
+"meaning": "world",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "nexus",
+"kind": "word",
+"meaning": "bond",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.85
+},
+{
+"text": "opus",
+"kind": "word",
+"meaning": "work",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "ergo",
+"kind": "word",
+"meaning": "therefore",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "sophos",
+"kind": "word",
+"meaning": "wise",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "verum",
+"kind": "word",
+"meaning": "truth",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "veritas",
+"kind": "word",
+"meaning": "truth",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "lucis",
+"kind": "word",
+"meaning": "of light",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "fortuna",
+"kind": "word",
+"meaning": "luck",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "gloria",
+"kind": "word",
+"meaning": "glory",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "virtus",
+"kind": "word",
+"meaning": "virtue",
+"origin": "latin",
+"themes": [
+"business_finance",
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "mens",
+"kind": "word",
+"meaning": "mind",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "cor",
+"kind": "word",
+"meaning": "heart",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "animus",
+"kind": "word",
+"meaning": "spirit",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "genius",
+"kind": "word",
+"meaning": "inborn talent",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "ingenium",
+"kind": "word",
+"meaning": "talent",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "fides",
+"kind": "word",
+"meaning": "trust",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "pax",
+"kind": "word",
+"meaning": "peace",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "lex",
+"kind": "word",
+"meaning": "law",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "rex",
+"kind": "word",
+"meaning": "king",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "regis",
+"kind": "word",
+"meaning": "king's",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.2
+},
+{
+"text": "dux",
+"kind": "word",
+"meaning": "leader",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "magna",
+"kind": "word",
+"meaning": "great",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "magnus",
+"kind": "word",
+"meaning": "great",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "maxima",
+"kind": "word",
+"meaning": "greatest",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "minima",
+"kind": "word",
+"meaning": "least",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "optima",
+"kind": "word",
+"meaning": "best",
+"origin": "latin",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "novus",
+"kind": "word",
+"meaning": "new",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "vita",
+"kind": "word",
+"meaning": "life",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "anima",
+"kind": "word",
+"meaning": "soul",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "lux",
+"kind": "word",
+"meaning": "light",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "umbra",
+"kind": "word",
+"meaning": "shade",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "nox",
+"kind": "word",
+"meaning": "night",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "aurora",
+"kind": "word",
+"meaning": "dawn",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.8
+},
+{
+"text": "solis",
+"kind": "word",
+"meaning": "of the sun",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "lunae",
+"kind": "word",
+"meaning": "of the moon",
+"origin": "latin",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "orbis",
+"kind": "word",
+"meaning": "circle, world",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "axis",
+"kind": "word",
+"meaning": "line of rotation",
+"origin": "latin",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "nodus",
+"kind": "word",
+"meaning": "knot",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3
+},
+{
+"text": "rete",
+"kind": "word",
+"meaning": "net",
+"origin": "latin",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3
+},
+{
+"text": "textus",
+"kind": "word",
+"meaning": "woven",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "codex",
+"kind": "word",
+"meaning": "book, code",
+"origin": "latin",
+"themes": [
+"ai_tech",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "liber",
+"kind": "word",
+"meaning": "book",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "scriptum",
+"kind": "word",
+"meaning": "writing",
+"origin": "latin",
+"themes": [
+"creative_media"
+],
+"brand": 0.3
+},
+{
+"text": "doctus",
+"kind": "word",
+"meaning": "taught",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "sapiens",
+"kind": "word",
+"meaning": "wise",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "cognito",
+"kind": "word",
+"meaning": "known",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "mentis",
+"kind": "word",
+"meaning": "of the mind",
+"origin": "latin",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.3
+},
+{
+"text": "cosmos",
+"kind": "word",
+"meaning": "order, universe",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "chaos",
+"kind": "word",
+"meaning": "void",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "logos",
+"kind": "word",
+"meaning": "word, reason",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "nous",
+"kind": "word",
+"meaning": "mind",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "psyche",
+"kind": "word",
+"meaning": "soul",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.5
+},
+{
+"text": "sophia",
+"kind": "word",
+"meaning": "wisdom",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "techne",
+"kind": "word",
+"meaning": "craft",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "tekne",
+"kind": "word",
+"meaning": "craft",
+"origin": "greek",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "arete",
+"kind": "word",
+"meaning": "excellence",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"business_finance"
+],
+"brand": 0.7
+},
+{
+"text": "kairos",
+"kind": "word",
+"meaning": "right moment",
+"origin": "greek",
+"themes": [
+"mind_knowledge",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "chronos",
+"kind": "word",
+"meaning": "time",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "aion",
+"kind": "word",
+"meaning": "age",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.4
+},
+{
+"text": "eidos",
+"kind": "word",
+"meaning": "form",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "ethos",
+"kind": "word",
+"meaning": "character",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "mythos",
+"kind": "word",
+"meaning": "story",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "stoa",
+"kind": "word",
+"meaning": "porch",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "polis",
+"kind": "word",
+"meaning": "city",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "oikos",
+"kind": "word",
+"meaning": "house",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "nomos",
+"kind": "word",
+"meaning": "law",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "telos",
+"kind": "word",
+"meaning": "goal, end",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.7
+},
+{
+"text": "topos",
+"kind": "word",
+"meaning": "place",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "pneuma",
+"kind": "word",
+"meaning": "breath",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "hyle",
+"kind": "word",
+"meaning": "matter",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "physis",
+"kind": "word",
+"meaning": "nature",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "aether",
+"kind": "word",
+"meaning": "upper sky",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "helios",
+"kind": "word",
+"meaning": "sun",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "selene",
+"kind": "word",
+"meaning": "moon",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "gaia",
+"kind": "word",
+"meaning": "earth",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "eos",
+"kind": "word",
+"meaning": "dawn",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "hemera",
+"kind": "word",
+"meaning": "day",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "nyx",
+"kind": "word",
+"meaning": "night",
+"origin": "greek",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "zeus",
+"kind": "word",
+"meaning": "sky god",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.2
+},
+{
+"text": "athena",
+"kind": "word",
+"meaning": "wisdom goddess",
+"origin": "greek",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.4
+},
+{
+"text": "apollo",
+"kind": "word",
+"meaning": "sun god",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "hermes",
+"kind": "word",
+"meaning": "messenger god",
+"origin": "greek",
+"themes": [
+"ai_tech",
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "iris",
+"kind": "word",
+"meaning": "messenger, rainbow",
+"origin": "greek",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "nike",
+"kind": "word",
+"meaning": "victory",
+"origin": "greek",
+"themes": [
+"business_finance"
+],
+"brand": 0.1
+},
+{
+"text": "orion",
+"kind": "word",
+"meaning": "hunter, star group",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "lyra",
+"kind": "word",
+"meaning": "harp, star group",
+"origin": "greek",
+"themes": [
+"creative_media",
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "vega",
+"kind": "word",
+"meaning": "star name",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.7
+},
+{
+"text": "sirius",
+"kind": "word",
+"meaning": "bright star",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "altair",
+"kind": "word",
+"meaning": "star name",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "rigel",
+"kind": "word",
+"meaning": "star name",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "polaris",
+"kind": "word",
+"meaning": "north star",
+"origin": "greek",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "fire",
+"kind": "word",
+"meaning": "flame",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "flame",
+"kind": "word",
+"meaning": "burning gas",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "frost",
+"kind": "word",
+"meaning": "ice crust",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "snow",
+"kind": "word",
+"meaning": "ice flakes",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "rain",
+"kind": "word",
+"meaning": "water drops",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "mist",
+"kind": "word",
+"meaning": "fine fog",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "dawn",
+"kind": "word",
+"meaning": "first light",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "dusk",
+"kind": "word",
+"meaning": "twilight",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "ember",
+"kind": "word",
+"meaning": "glowing coal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "stone",
+"kind": "word",
+"meaning": "rock",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "rock",
+"kind": "word",
+"meaning": "stone",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "cliff",
+"kind": "word",
+"meaning": "steep rock",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "dune",
+"kind": "word",
+"meaning": "sand hill",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "reef",
+"kind": "word",
+"meaning": "ridge in sea",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "cove",
+"kind": "word",
+"meaning": "small bay",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "bay",
+"kind": "word",
+"meaning": "inlet",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "harbor",
+"kind": "word",
+"meaning": "safe port",
+"origin": "germanic",
+"themes": [
+"nature_energy",
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "haven",
+"kind": "word",
+"meaning": "safe place",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "shore",
+"kind": "word",
+"meaning": "coast",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "isle",
+"kind": "word",
+"meaning": "island",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "oak",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "ash",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "elm",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "pine",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "fern",
+"kind": "word",
+"meaning": "plant",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "moss",
+"kind": "word",
+"meaning": "plant",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "ivy",
+"kind": "word",
+"meaning": "climbing plant",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "lotus",
+"kind": "word",
+"meaning": "water flower",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "willow",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "cedar",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "aspen",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "birch",
+"kind": "word",
+"meaning": "tree",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "hawk",
+"kind": "word",
+"meaning": "bird of prey",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "falcon",
+"kind": "word",
+"meaning": "swift bird",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "raven",
+"kind": "word",
+"meaning": "dark bird",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "wren",
+"kind": "word",
+"meaning": "small bird",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "lark",
+"kind": "word",
+"meaning": "morning bird",
+"origin": "germanic",
+"themes": [
+"nature_energy",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "swift",
+"kind": "word",
+"meaning": "quick",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "fox",
+"kind": "word",
+"meaning": "clever animal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "wolf",
+"kind": "word",
+"meaning": "pack animal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.2
+},
+{
+"text": "lynx",
+"kind": "word",
+"meaning": "wild cat",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "otter",
+"kind": "word",
+"meaning": "river animal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "orca",
+"kind": "word",
+"meaning": "sea animal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "koi",
+"kind": "word",
+"meaning": "carp",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.7
+},
+{
+"text": "quartz",
+"kind": "word",
+"meaning": "mineral",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "opal",
+"kind": "word",
+"meaning": "gem",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "amber",
+"kind": "word",
+"meaning": "resin",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "jade",
+"kind": "word",
+"meaning": "green stone",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "onyx",
+"kind": "word",
+"meaning": "black stone",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.6
+},
+{
+"text": "ruby",
+"kind": "word",
+"meaning": "red gem",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "pearl",
+"kind": "word",
+"meaning": "sea gem",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.6
+},
+{
+"text": "coral",
+"kind": "word",
+"meaning": "reef animal",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "cobalt",
+"kind": "word",
+"meaning": "blue metal",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "neon",
+"kind": "word",
+"meaning": "noble gas",
+"origin": "germanic",
+"themes": [
+"science_math",
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "argon",
+"kind": "word",
+"meaning": "noble gas",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "xenon",
+"kind": "word",
+"meaning": "noble gas",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.6
+},
+{
+"text": "helium",
+"kind": "word",
+"meaning": "light gas",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.5
+},
+{
+"text": "carbon",
+"kind": "word",
+"meaning": "element",
+"origin": "germanic",
+"themes": [
+"science_math",
+"nature_energy"
+],
+"brand": 0.6
+},
+{
+"text": "zinc",
+"kind": "word",
+"meaning": "metal",
+"origin": "germanic",
+"themes": [
+"science_math"
+],
+"brand": 0.3
+},
+{
+"text": "iron",
+"kind": "word",
+"meaning": "metal",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "steel",
+"kind": "word",
+"meaning": "alloy",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "bronze",
+"kind": "word",
+"meaning": "alloy",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "silver",
+"kind": "word",
+"meaning": "metal",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.4
+},
+{
+"text": "gold",
+"kind": "word",
+"meaning": "metal",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.5
+},
+{
+"text": "platinum",
+"kind": "word",
+"meaning": "metal",
+"origin": "germanic",
+"themes": [
+"business_finance"
+],
+"brand": 0.3
+},
+{
+"text": "titan",
+"kind": "word",
+"meaning": "giant",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "atlas",
+"kind": "word",
+"meaning": "map book",
+"origin": "germanic",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.8
+},
+{
+"text": "mosaic",
+"kind": "word",
+"meaning": "picture of tiles",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.7
+},
+{
+"text": "tile",
+"kind": "word",
+"meaning": "flat piece",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "kite",
+"kind": "word",
+"meaning": "flying toy",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "sail",
+"kind": "word",
+"meaning": "wind sheet",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "mast",
+"kind": "word",
+"meaning": "ship pole",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.3
+},
+{
+"text": "keel",
+"kind": "word",
+"meaning": "ship spine",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "harvest",
+"kind": "word",
+"meaning": "gathering",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "orchard",
+"kind": "word",
+"meaning": "fruit trees",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "garden",
+"kind": "word",
+"meaning": "planted yard",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "terrace",
+"kind": "word",
+"meaning": "steps of land",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.4
+},
+{
+"text": "trail",
+"kind": "word",
+"meaning": "path",
+"origin": "germanic",
+"themes": [
+"nature_energy"
+],
+"brand": 0.5
+},
+{
+"text": "path",
+"kind": "word",
+"meaning": "way",
+"origin": "germanic",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "way",
+"kind": "word",
+"meaning": "road, method",
+"origin": "germanic",
+"themes": [
+"mind_knowledge"
+],
+"brand": 0.6
+},
+{
+"text": "gate",
+"kind": "word",
+"meaning": "entrance",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "door",
+"kind": "word",
+"meaning": "entrance",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "key",
+"kind": "word",
+"meaning": "opener",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "lock",
+"kind": "word",
+"meaning": "fastener",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.3
+},
+{
+"text": "open",
+"kind": "word",
+"meaning": "not closed",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "core",
+"kind": "word",
+"meaning": "center",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "base",
+"kind": "word",
+"meaning": "foundation",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+},
+{
+"text": "hub",
+"kind": "word",
+"meaning": "center",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.8
+},
+{
+"text": "loop",
+"kind": "word",
+"meaning": "circle",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "fuse",
+"kind": "word",
+"meaning": "join",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.7
+},
+{
+"text": "blend",
+"kind": "word",
+"meaning": "mix",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.5
+},
+{
+"text": "mix",
+"kind": "word",
+"meaning": "combine",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "merge",
+"kind": "word",
+"meaning": "join",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "join",
+"kind": "word",
+"meaning": "connect",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "bond",
+"kind": "word",
+"meaning": "tie",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "tie",
+"kind": "word",
+"meaning": "knot",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.4
+},
+{
+"text": "knot",
+"kind": "word",
+"meaning": "tied loop",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.5
+},
+{
+"text": "weft",
+"kind": "word",
+"meaning": "crosswise thread",
+"origin": "germanic",
+"themes": [
+"creative_media"
+],
+"brand": 0.4
+},
+{
+"text": "warp",
+"kind": "word",
+"meaning": "lengthwise thread, bend",
+"origin": "germanic",
+"themes": [
+"ai_tech"
+],
+"brand": 0.6
+}
+]

@@ -1,0 +1,10 @@
+# Required
+streamlit>=1.50
+wordfreq==3.1.1
+
+# Optional: every one has a tested fallback; the tool runs (and is tested) without them.
+pyphen==0.18.1            # better syllable splits
+pronouncing==0.3.0        # CMU pronunciation dictionary (syllable counts)
+dnspython==2.9.0          # DNS pre-filter client (a built-in UDP client is used without it)
+vaderSentiment==3.3.2     # second opinion on negative words
+nltk==3.10.3              # WordNet glosses (corpus download is optional; curated fallback)

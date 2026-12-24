@@ -1,0 +1,10 @@
+{
+  "_doc": "score = sum(weight_i * part_i); weights sum to 1. pronounceability: can it be said at first sight. spelling: can it be typed after hearing it. memorability: rhythm, open ending, sound play. brevity: fit to the brief's length range. distinctiveness: not a near-copy of a very common word. meaning: parts recognisable and positively related. brand_fit: endings/flavour/style match. Hard flags override the sum (reject); trademark_like caps the score at 55.",
+  "pronounceability": 0.24,
+  "spelling": 0.10,
+  "memorability": 0.17,
+  "brevity": 0.11,
+  "distinctiveness": 0.10,
+  "meaning": 0.14,
+  "brand_fit": 0.14
+}
